@@ -1,0 +1,41 @@
+==================================================================================
+CORRECTED AUTHORITATIVE FIGURE 5
+==================================================================================
+F1_MEAN_IN_O_A=2.177710062
+F1_BAUR=0.016648322
+F1_O6_HULL_A3=13.434149329
+F1_VOLUME_A3=5611.422463855
+
+F2_MEAN_GA_O_A=2.043065178
+F2_BAUR=0.038779887
+F2_O6_HULL_A3=11.171934651
+F2_VOLUME_A3=5588.417538768
+
+F2_VS_F1_MEAN_DISTANCE_PCT=-6.182865
+F2_OVER_F1_BAUR_RATIO=2.329357
+F2_VS_F1_BAUR_PCT=+132.935704
+F2_VS_F1_HULL_PCT=-16.839285
+F2_VS_F1_VOLUME_PCT=-0.409966
+
+OUTPUTS:
+Figure5_F2_vs_F1_comparison_authoritative.csv ebc5cf20ccddf71dad35403681b7fc8064ace067c124e31d4b1da6b9528a29c2
+Figure5_corrected_caption.txt a5dd2cc0f34eff5ce373a3da5926f14cc52d336b52ff7541d96ea1806ef8f25f
+Figure5_generation_report.txt 4c7724fea90257531cc6b67f47a54f75943ecb55cf630a5d960c02cd9998b3d8
+Figure5_nearest6_distances_authoritative.csv 2c6f3ad4916178560f964ce6d7cd2ade50745bc2d672b739e620828c9ddb0fb1
+Figure5_structural_metrics_authoritative.csv 7d99c355e79677ad4e90ce3353ce9b78e83ba92d89cefb75ad8d198207de7e2d
+Figure5_terminal_audit.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Figure5a_F1_InO_authoritative.pdf 7ce1a2b8a73318702db6566e3c0c1cb37087e97796e99be744cf95a896cf80bb
+Figure5a_F1_InO_authoritative.png 2a5e66cbe3b3f4fd4b5e1b2f0d19a155b4a6143af6e32dedc535638723221c8a
+Figure5b_F2_GaO_authoritative.pdf 6789f80873225ef98f60e25b1b3d88a5ecce2bd00da10c029f568e85e4c158c2
+Figure5b_F2_GaO_authoritative.png ffd5ee0d76687842035aefec73114bf869169f5514e29d522c130465542a5235
+Figure5c_F2_vs_F1_authoritative.pdf f37c97dc7dcb356ff0fce6db1719ba9c343e05cfac6129f4a21fa5d6d4ed4aea
+Figure5c_F2_vs_F1_authoritative.png 6b766b067a280f01e09c966b891312dce6f6f47ec4a71713333ebc305ce46886
+make_corrected_figure5.py f6705a69a6eed24bfae66179a90c4f3ae1c0c24bbbf907ace248ce917df69a1f
+
+ROOT_SEAL_SHA256=8c80fe31350bf62a5cb636f7be4c95114c0ab790b7f67c5dcaafc07b62a3e3f5
+V2_FILES=1343
+SCIENTIFIC_SIMULATION_RUN=NO
+CPU_POSTPROCESSING_ONLY=YES
+SEALED_V2_MODIFIED=NO
+FIGURE5_REGENERATION=PASS
+==================================================================================

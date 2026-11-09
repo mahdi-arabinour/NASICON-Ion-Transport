@@ -1,0 +1,6 @@
+finalist,mean3seed_Ea_eV,mean3seed_R2,seed_independent_resampling_B,Ea_resample_q025_eV,Ea_resample_median_eV,Ea_resample_q975_eV,resample_fraction_Ea_positive,resample_fraction_Ea_positive_and_R2_ge_0p90,num_direct_seed_fits_reportable,reference_status
+F1,0.13162832950205236,0.9933058073339884,50000,0.08548321723504143,0.13162832950205167,0.18388486795585615,1.0,0.92602,1,Sensitivity only; three seeds per condition; not an inferential confidence interval
+F2,0.15430736839393958,0.9860229008444638,50000,0.11554862247525827,0.15365857929873952,0.24659259059195504,1.0,0.80714,1,Sensitivity only; three seeds per condition; not an inferential confidence interval
+F3,0.08284144118448007,0.9782859556915485,50000,0.036476412287751316,0.08310513477947483,0.12333230764954342,1.0,0.68326,1,Sensitivity only; three seeds per condition; not an inferential confidence interval
+F4,0.1343415524419237,0.9992463265601793,50000,0.098285066050503,0.1343415524419237,0.17200635677291223,1.0,1.0,3,Sensitivity only; three seeds per condition; not an inferential confidence interval
+F5,0.11386711080452308,0.9679343246168464,50000,0.08858726265996528,0.11386711080452246,0.13808918250122604,1.0,0.79802,1,Sensitivity only; three seeds per condition; not an inferential confidence interval

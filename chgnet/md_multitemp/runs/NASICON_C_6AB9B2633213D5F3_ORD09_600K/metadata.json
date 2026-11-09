@@ -1,0 +1,32 @@
+{
+  "candidate_id": "NASICON_C_6AB9B2633213D5F3",
+  "formula": "Na3.4Hf1.9Zn0.1Si2.2P0.8O12",
+  "structure_id": "NASICON_C_6AB9B2633213D5F3_ORD09",
+  "ordering_id": "ORD09",
+  "input_relax_status": "CONVERGED_QC_PASS",
+  "input_final_fmax_eV_A": 0.0348895432595028,
+  "input_cif": "chgnet/results/relaxed_cif/NASICON_C_6AB9B2633213D5F3_ORD09_relaxed.cif",
+  "input_sha256": "c5e418aee501df84875e44ba23adef8d8c4eb03ac3803950805a137648197605",
+  "atom_count": 408,
+  "protocol": {
+    "chgnet_checkpoint": "0.3.0",
+    "ensemble": "NVT",
+    "thermostat": "Berendsen",
+    "starting_temperature_K": 300,
+    "target_temperature_K": 600,
+    "timestep_fs": 2.0,
+    "taut_fs": 200.0,
+    "equilibration_ps": 5.0,
+    "production_ps": 20.0,
+    "total_ps": 25.0,
+    "total_steps": 12500,
+    "loginterval_steps": 10,
+    "seed": 20260810
+  },
+  "hardware": {
+    "device": "cuda",
+    "gpu": "NVIDIA L4"
+  },
+  "torch": "2.7.1+cu128",
+  "torch_cuda_runtime": "12.8"
+}

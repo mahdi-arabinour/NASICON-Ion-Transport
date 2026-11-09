@@ -1,0 +1,4 @@
+scheme,n_targets,n_groups,largest_group_targets,largest_group_target_fraction,singleton_groups
+chemistry_grouped,107,40,15,0.14018691588785046,24
+publication_grouped,107,34,22,0.205607476635514,18
+chemistry_publication_connected,107,19,55,0.514018691588785,11

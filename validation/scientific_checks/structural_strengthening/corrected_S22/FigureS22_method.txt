@@ -1,0 +1,14 @@
+AUTHORITATIVE FIGURE S22 METHOD
+================================
+Structures: authoritative final Quantum ESPRESSO-derived P1 CIFs.
+Radiation: Cu Kalpha, lambda = 1.5406 A.
+Displayed range: 10 <= 2theta <= 80 deg.
+Atomic scattering: neutral-atom International Tables 1992 coefficients through Gemmi 0.7.4.
+For each reflection, s^2 = (sin(theta)/lambda)^2 = 1/(4d^2).
+Structure factor: F(hkl) = sum_j occ_j f_j(s^2) exp[2*pi*i*(h*x_j+k*y_j+l*z_j)].
+P1 Friedel treatment: one canonical member of each +/-hkl pair is calculated and multiplied by multiplicity 2.
+Lorentz-polarization: LP = (1 + cos^2(2theta)) / (sin^2(theta)*cos(theta)).
+Intensity: I proportional to multiplicity * |F|^2 * LP.
+Numerically equal powder lines are merged at 1e-8 deg in 2theta.
+No instrumental broadening, preferred orientation, absorption, thermal displacement factor, or Rietveld model is applied.
+Each finalist pattern is independently normalized so its maximum calculated intensity equals 100.

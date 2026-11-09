@@ -1,0 +1,12 @@
+{
+  "fixed_oof_group_equal_mae_mean": 0.3195758416682604,
+  "fixed_oof_group_equal_baseline_mae_mean": 0.4074380317944657,
+  "fixed_oof_n_repeats": 10,
+  "loco_group_equal_mae": 0.3255986000345189,
+  "loco_group_equal_baseline_mae": 0.4060949896640298,
+  "loco_components": 19,
+  "singletons": 11,
+  "model_better_components": 11,
+  "model_worse_components": 8,
+  "warning": "These fixed-model OOF and LOCO diagnostics use distinct protocols and are NOT independent uncertainty intervals for the five-repeat nested estimates."
+}

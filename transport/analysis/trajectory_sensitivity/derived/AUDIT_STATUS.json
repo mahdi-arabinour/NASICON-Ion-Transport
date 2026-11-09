@@ -1,0 +1,12 @@
+{
+  "conditions": 15,
+  "runs": 45,
+  "seed_fits": 15,
+  "reportable_seed_fits": 7,
+  "nonmonotonic_seed_series": 4,
+  "all_preliminary_run_flags_pass": true,
+  "raw_traj_inside_release": 0,
+  "bootstrap_draws": 50000,
+  "800K_highest_mean_finalist": "F3",
+  "800K_mean_D_max_over_min": 1.1862186031033828
+}

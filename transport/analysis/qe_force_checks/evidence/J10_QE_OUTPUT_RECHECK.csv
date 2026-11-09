@@ -1,0 +1,5 @@
+candidate,atoms,ecutwfc_Ry,ecutrho_Ry,kpoint,BFGS_accepted,job_done,SCF_force_correction_warnings,last_reported_total_force_Ry_per_bohr,last_reported_pressure_kbar
+F1,409,70,560,Gamma,True,True,1,0.005503,-0.01
+F2,409,70,560,Gamma,True,True,2,0.004186,0.08
+F3,406,70,560,Gamma,True,True,1,0.003416,-0.01
+F5,408,70,560,Gamma,True,True,1,0.004973,-0.03

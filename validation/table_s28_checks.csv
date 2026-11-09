@@ -1,0 +1,11 @@
+composition,manuscript_full_median_rank,manuscript_total_median_rank,manuscript_top50,manuscript_top100,candidate_id,composition_key,total_full_grid_rank_median,total_top50,total_top100,total_rank_difference,top50_match,top100_match
+Na3.45Ga0.05Zr1.95Si2.4P0.6O12,17.0,6,True,True,NASICON_C_93B191BDB2A419C1,Ga:0.05|Na:3.45|O:12|P:0.6|Si:2.4|Zr:1.95,6.0,True,True,0.0,True,True
+Na3.45In0.05Zr1.95Si2.4P0.6O12,1.0,1,True,True,NASICON_C_610ACBF0099065DB,In:0.05|Na:3.45|O:12|P:0.6|Si:2.4|Zr:1.95,1.0,True,True,0.0,True,True
+Na3.4Ca0.1Zr1.9Si2.2P0.8O12,26.0,140,False,False,NASICON_C_C7DFF1D7F26CAF3D,Ca:0.1|Na:3.4|O:12|P:0.8|Si:2.2|Zr:1.9,140.0,False,False,0.0,True,True
+Na3.4Hf1.9Zn0.1Si2.2P0.8O12,38.0,71.5,False,True,NASICON_C_6AB9B2633213D5F3,Hf:1.9|Na:3.4|O:12|P:0.8|Si:2.2|Zn:0.1,71.5,False,True,0.0,True,True
+Na3.4Y0.2Zr1.8Si2.2P0.8O12,34.5,16.5,True,True,NASICON_C_FCCF06002B87AD68,Na:3.4|O:12|P:0.8|Si:2.2|Y:0.2|Zr:1.8,16.5,True,True,0.0,True,True
+Na3.3Ca0.05Zr1.95Si2.2P0.8O12,3.5,9,True,True,NASICON_C_0D327B5C3BFCCC7A,Ca:0.05|Na:3.3|O:12|P:0.8|Si:2.2|Zr:1.95,9.0,True,True,0.0,True,True
+Na3.4Sr0.1Zr1.9Si2.2P0.8O12,48.0,175.5,False,False,NASICON_C_2A0D2D9BC989869A,Na:3.4|O:12|P:0.8|Si:2.2|Sr:0.1|Zr:1.9,175.5,False,False,0.0,True,True
+Na3.3Ca0.05Hf1.95Si2.2P0.8O12,23.0,26.5,True,True,NASICON_C_B22AA05DAC592DBA,Ca:0.05|Hf:1.95|Na:3.3|O:12|P:0.8|Si:2.2,26.5,True,True,0.0,True,True
+Na3.4Ca0.1Hf1.9Si2.2P0.8O12,74.5,134,False,False,NASICON_C_48341557CE953483,Ca:0.1|Hf:1.9|Na:3.4|O:12|P:0.8|Si:2.2,134.0,False,False,0.0,True,True
+Na3.5Zn0.15Zr1.85Si2.2P0.8O12,11.0,35.5,True,True,NASICON_C_242C194F1CBEDA7A,Na:3.5|O:12|P:0.8|Si:2.2|Zn:0.15|Zr:1.85,35.5,True,True,0.0,True,True

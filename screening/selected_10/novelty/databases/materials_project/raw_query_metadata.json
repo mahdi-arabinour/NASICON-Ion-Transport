@@ -1,0 +1,11 @@
+{
+  "candidate_count": 10,
+  "credential_source": "MP_API_KEY environment variable",
+  "credential_stored": false,
+  "mp_api_version": "unknown",
+  "notes": "Database observations are not absolute proof of novelty or absence.",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "python": "3.12.4",
+  "queried_at_utc": "2026-08-09T03:23:22.602981+00:00",
+  "top_n_neighbors": 20
+}

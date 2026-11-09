@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "candidate_id": "NASICON_C_0D327B5C3BFCCC7A",
+  "formula": "Na3.3Ca0.05Zr1.95Si2.2P0.8O12",
+  "structure_id": "NASICON_C_0D327B5C3BFCCC7A_ORD10",
+  "ordering_id": "ORD10",
+  "temperature_K": 800,
+  "trajectory_frames": 1251,
+  "total_steps": 12500,
+  "total_ps": 25.0,
+  "wall_s": 2520.4792342185974,
+  "finished_utc": "2026-08-10T09:31:13.052897+00:00"
+}

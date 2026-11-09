@@ -1,0 +1,53 @@
+FIGURE 6 - CHGNET -> DFT STRUCTURAL VALIDATION
+============================================
+
+F1
+  CHGNet volume = 5643.838754274 A3
+  DFT volume = 5611.422463855 A3
+  Delta V/V = -0.574366%
+  RMS principal strain = 0.285576%
+  Max abs principal strain = 0.487154%
+  All-atom RMS = 0.024745710 A
+  Na RMS = 0.018551272 A
+  Framework RMS = 0.025822066 A
+
+F2
+  CHGNet volume = 5625.941329947 A3
+  DFT volume = 5588.417538768 A3
+  Delta V/V = -0.666978%
+  RMS principal strain = 0.385518%
+  Max abs principal strain = 0.659889%
+  All-atom RMS = 0.035027581 A
+  Na RMS = 0.050709038 A
+  Framework RMS = 0.030888218 A
+
+F3
+  CHGNet volume = 5648.072444224 A3
+  DFT volume = 5608.503139727 A3
+  Delta V/V = -0.700581%
+  RMS principal strain = 0.374472%
+  Max abs principal strain = 0.637633%
+  All-atom RMS = 0.026899616 A
+  Na RMS = 0.022220159 A
+  Framework RMS = 0.027716566 A
+
+F5
+  CHGNet volume = 5506.047382486 A3
+  DFT volume = 5543.264957995 A3
+  Delta V/V = +0.675940%
+  RMS principal strain = 0.487098%
+  Max abs principal strain = 0.661306%
+  All-atom RMS = 0.025302584 A
+  Na RMS = 0.022522816 A
+  Framework RMS = 0.025822654 A
+
+MAX_ABS_VOLUME_CHANGE_PCT=0.700581
+MAX_RMS_PRINCIPAL_STRAIN_PCT=0.487098
+MAX_ALL_ATOM_RMS_A=0.035027581
+MAX_FRAMEWORK_RMS_A=0.030888218
+MAX_NA_RMS_FINALIST=F2
+MAX_NA_RMS_A=0.050709038
+
+SCIENTIFIC_SIMULATION_RUN=NO
+CPU_POSTPROCESSING_ONLY=YES
+SEALED_V2_MODIFIED=NO

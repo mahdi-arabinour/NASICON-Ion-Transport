@@ -1,0 +1,85 @@
+{
+  "audit_status": "PASS",
+  "scope": "retrospective finite-time sensitivity diagnostics, not proof of physical convergence",
+  "source_files_sha256": {
+    "RAW_FRAME_45_RECOMPUTED_DIFFUSIVITY.csv": "cdb4f16f8d5e5afca404828e1a3678238a59f14ee2ed80416ffef9c47b206897",
+    "RAW_FRAME_15_SEED_ARRHENIUS.csv": "8e198c036a22ca13bbaf92566267b7f8d39b99197e36c3db62bf95ab2887998e",
+    "RAW_FRAME_INTEGRITY_45.csv": "4b60a6849ab56c93455b4e88bbaa26155fc0261364ce71cd6642396bed4d632f",
+    "RAW_FRAME_AUDIT_STATUS.json": "eb78f3ecdf1579d18b8474d018900bfcc5de4f45d25bc892db80f12e247b10c5"
+  },
+  "trajectories": 45,
+  "finalists": 5,
+  "temperatures_K": [
+    600,
+    800,
+    1000
+  ],
+  "seeds_per_condition": 3,
+  "production_ps": 20,
+  "equilibration_ps": 5,
+  "frame_spacing_ps": 0.02,
+  "frames_per_trajectory": 1251,
+  "primary_TAMSD_fit_lag_ps": [
+    4,
+    14
+  ],
+  "alternative_windows_ps": [
+    "2-6",
+    "4-8",
+    "6-10",
+    "8-12",
+    "10-14"
+  ],
+  "overlapping_fit_windows_independent_observations": false,
+  "total_alternative_window_slopes": 225,
+  "all_primary_D_positive": true,
+  "primary_fit_R2_median": 0.997558746445568,
+  "primary_fit_R2_ge_0_99": 40,
+  "lag_window_cv_median": 0.09633379369696843,
+  "lag_window_cv_max": 0.44198122869500067,
+  "runs_window_cv_gt_0_10": 21,
+  "runs_window_cv_gt_0_20": 3,
+  "window_spread_over_primary_median": 0.26091844974559736,
+  "runs_window_spread_over_primary_gt_0_20": 29,
+  "runs_window_spread_over_primary_gt_0_50": 4,
+  "window_spread_over_primary_max": 1.4222655384188987,
+  "non_monotonic_seed_temperature_series": 4,
+  "arrhenius_passing_seed_series": 7,
+  "arrhenius_total_seed_series": 15,
+  "runlevel_frozen_QC_preserved_all": true,
+  "replay_45_agreement": true,
+  "time_origins_at_14_ps": 301,
+  "time_origins_statistically_independent": false,
+  "long_time_diffusion_converged": "NOT_ESTABLISHED",
+  "winner_each_seed_800K": [
+    {
+      "seed": 20260810,
+      "finalist": "F2"
+    },
+    {
+      "seed": 20260811,
+      "finalist": "F1"
+    },
+    {
+      "seed": 20260812,
+      "finalist": "F3"
+    }
+  ],
+  "D800_mean_cm2_s": {
+    "F1": 1.3595428958826528e-05,
+    "F2": 1.2021707623507882e-05,
+    "F3": 1.426037322407481e-05,
+    "F4": 1.2791065836883334e-05,
+    "F5": 1.253110244595579e-05
+  },
+  "D800_sample_CV": {
+    "F1": 0.23789057553086077,
+    "F2": 0.41214256446347936,
+    "F3": 0.23658015144775044,
+    "F4": 0.03739410977528939,
+    "F5": 0.2535752746735902
+  },
+  "physical_simulations_performed": 0,
+  "figure": "FIG_S36_R03_MD_WINDOW_AND_SEED_SENSITIVITY.png",
+  "table": "R03_TABLE_S36.csv"
+}

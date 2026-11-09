@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "nested": "702a0305554b9cbcc1154ca3e34518c55d490521e841f0e163ed08e2870213c5",
+    "folds": "77713bd4094e17c8e30dbe7c753f4fc2ad0e7dd2a6bbcf820433f4028429e496",
+    "groups": "8d67eb4006a94b91788aa9cf460271300592b8e7153baa98b3540c5d138c0ed4",
+    "published": "65ce7391d89afbd863a3e147f4c54b0bf43cee7d54d1bda874446af99721fb85",
+    "r02_nested": "c07aadbe82456e57e7ed325026a373df283fe4dbbcaa20c059f58d56e5f12b0b",
+    "r02_oof_equal": "3974f39d0cccdf89a0faf995ed16fb3831d377a376f0813cf2db44bc49083289",
+    "r02x_loco": "a1d811e22b5bbec05bb9653cfc0e9e8ac6f8cc47a5be282b4a5e6a40c0c9afb9"
+  },
+  "nested_metrics_rows": 45,
+  "blend_repeat_rows": 15,
+  "n_distinct_compositions": 107,
+  "n_repeat_by_scheme": 5,
+  "n_folds_per_repeat": 5,
+  "published_means_sd_exactly_reproduced": true,
+  "r02_connected_nested_matches": true,
+  "publication_repeat3_r2": 0.1018463743831585,
+  "connected_max_heldout_fold_n": 71,
+  "model_fits_executed": 0,
+  "scientific_simulations_executed": 0,
+  "interpretation": "Sample SD across five overlapping repeated partitions of same 107 formulas is descriptive, NOT a confidence interval or external-validation uncertainty; fixed-model 10 repeats and LOCO are separate analyses."
+}

@@ -1,0 +1,116 @@
+{
+  "notes": "Original August archive was provided as trajectory-only ZIP. Its checksum is not the SHA256 of the full August tar.gz. Five October originals are retained byte-identically.",
+  "august_traj_zip": {
+    "filename": "NASICON_AUGUST_RAW_TRAJECTORIES.zip",
+    "sha256": "108215264e0ff4fc81daee1ba5e9f58d76949f73fb83dff0712e330b7bbf68e1",
+    "count": 21,
+    "bytes": 638361745
+  },
+  "october": [
+    {
+      "filename": "NASICON_MD_F1_20261022.tar.gz",
+      "sha256": "176e44be62422befd837d2833a6e5e048f787ab8608fbd7de1a648b4584ba0e4",
+      "bytes": 191219535,
+      "traj_count": 6
+    },
+    {
+      "filename": "NASICON_MD_F2_20261022.tar.gz",
+      "sha256": "a58a53634321ce7ffb6eaae5c32933920512d1a313866397967e57c4120cb8b6",
+      "bytes": 191216106,
+      "traj_count": 6
+    },
+    {
+      "filename": "NASICON_MD_F3_20261022.tar.gz",
+      "sha256": "c4459971d4fcabad419a989b92c443ec97e3a51bdcfc5049ed02ee6a40f658a4",
+      "bytes": 189839157,
+      "traj_count": 6
+    },
+    {
+      "filename": "NASICON_MD_F4_20261022.tar.gz",
+      "sha256": "d03c7324abc138e23be772f310b344ae215171ae05bb6756628926b480186254",
+      "bytes": 190769847,
+      "traj_count": 6
+    },
+    {
+      "filename": "NASICON_MD_F5_20261022.tar.gz",
+      "sha256": "c8bb7042504adf633cbd8a6c884638a6d0c7c05ea2d59ebf3ea32dde80eeb81c",
+      "bytes": 190817901,
+      "traj_count": 6
+    }
+  ],
+  "removed_historical_manuscripts_and_si": [
+    [
+      "publication/NASICON_122_RAW_FRAME_VERIFIED_MANUSCRIPT_20261022.docx",
+      37291797
+    ],
+    [
+      "publication/NASICON_122_RAW_FRAME_VERIFIED_SUPPLEMENTARY_20261022.docx",
+      18918792
+    ],
+    [
+      "publication/NASICON_122_TOP100_Manuscript_20261022.docx",
+      37291262
+    ],
+    [
+      "publication/NASICON_122_TOP100_Supplementary_20261022.docx",
+      18880840
+    ],
+    [
+      "publication/NASICON_Ceramics_International_Manuscript_122.docx",
+      37294914
+    ],
+    [
+      "publication/NASICON_Ceramics_International_Supplementary_122.docx",
+      18878851
+    ],
+    [
+      "publication/journal_submission_20261022/NASICON_Submission_Manuscript_20261022.docx",
+      37291149
+    ],
+    [
+      "publication/journal_submission_20261022/NASICON_Submission_Supplementary_20261022.docx",
+      18918835
+    ],
+    [
+      "r01_20261023/publication/NASICON_20261022_R01_INTEGRATED_MANUSCRIPT.docx",
+      37295350
+    ],
+    [
+      "r01_20261023/publication/NASICON_20261022_R01_INTEGRATED_SI.docx",
+      19306961
+    ],
+    [
+      "r02_20261024/publication/NASICON_20261024_R02_UPDATED_MANUSCRIPT.docx",
+      37295730
+    ],
+    [
+      "r02_20261024/publication/NASICON_20261024_R02_UPDATED_SI.docx",
+      19557378
+    ],
+    [
+      "r02_extension_20261024/publication/NASICON_R02X_EXPERT_MANUSCRIPT_20261024.docx",
+      37296249
+    ],
+    [
+      "r02_extension_20261024/publication/NASICON_R02X_EXPERT_SUPPLEMENTARY_20261024.docx",
+      19717597
+    ],
+    [
+      "review_completion_20261022/NASICON_MANUSCRIPT_EVIDENCE_ALIGNED_20261022.docx",
+      37294209
+    ],
+    [
+      "review_completion_20261022/NASICON_SUPPLEMENTARY_EVIDENCE_ALIGNED_20261022.docx",
+      18877090
+    ]
+  ],
+  "preserved_reviewer_and_highlight_documents": [
+    "publication/current_integrated_20261025/R03_INDEPENDENT_REVIEWER_RESPONSE_20261024.docx",
+    "publication/journal_submission_20261022/Highlights.docx",
+    "publication/r03_working_20261024/NASICON_R03_REVIEWER_RESPONSE_20261024.docx",
+    "r01_20261023/publication/R01_FINAL_VALIDATION_REPORT_20261024.docx",
+    "r01_20261023/publication/R01_REVIEWER_RESPONSE.docx",
+    "r02_20261024/publication/R02_REVIEWER_RESPONSE_20261024.docx",
+    "r02_extension_20261024/publication/NASICON_R02X_REVIEWER_RESPONSE_20261024.docx"
+  ]
+}

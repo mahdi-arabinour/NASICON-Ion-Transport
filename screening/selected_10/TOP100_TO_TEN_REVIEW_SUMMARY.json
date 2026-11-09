@@ -1,0 +1,34 @@
+{
+  "literature_measurements": 122,
+  "training_targets": 107,
+  "generated_formula_count": 38325,
+  "training_formula_overlap_count": 34,
+  "unseen_formula_count": 38291,
+  "primary_model": "ExtraTrees_XGBoost_50_50_ensemble",
+  "rank_sort": [
+    "median_rank_ascending",
+    "mean_log10_sigma_descending"
+  ],
+  "top100_count": 100,
+  "top100_fraction_of_unseen": 0.002611579744587501,
+  "top100_ad_inside_count": 99,
+  "top100_ad_boundary_count": 1,
+  "top100_pure_Zr_host_count": 39,
+  "top100_pure_Hf_host_count": 25,
+  "investigated_count": 10,
+  "investigated_top50_count": 9,
+  "investigated_top100_count": 10,
+  "investigated_et_top50_count": 10,
+  "investigated_in_top100_on_each_of_10_seeded_ranks": 10,
+  "investigated_xgb_top100_count": 8,
+  "investigated_ad_inside_count": 10,
+  "investigated_20FU_integral_count": 10,
+  "comparison_groups": {
+    "Ga/In matched pair": 2,
+    "Ca 2x2 host/loading series": 4,
+    "Zn-containing chemistry examples": 2,
+    "Reference dopant chemistry": 2
+  },
+  "not_a_unique_algorithmic_selection": true,
+  "no_model_refitting_or_atomistic_recomputation": true
+}

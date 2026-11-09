@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "candidate_id": "NASICON_C_93B191BDB2A419C1",
+  "structure_id": "NASICON_C_93B191BDB2A419C1_ORD04",
+  "ordering_id": "ORD04",
+  "trajectory_frames": 1251,
+  "total_steps": 12500,
+  "total_ps": 25.0,
+  "wall_s": 2521.159749507904
+}

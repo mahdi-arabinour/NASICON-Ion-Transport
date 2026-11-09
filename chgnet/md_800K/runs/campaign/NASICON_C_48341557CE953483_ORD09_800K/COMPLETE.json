@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "candidate_id": "NASICON_C_48341557CE953483",
+  "formula": "Na3.4Ca0.1Hf1.9Si2.2P0.8O12",
+  "structure_id": "NASICON_C_48341557CE953483_ORD09",
+  "ordering_id": "ORD09",
+  "temperature_K": 800,
+  "trajectory_frames": 1251,
+  "total_steps": 12500,
+  "total_ps": 25.0,
+  "wall_s": 2649.5745253562927,
+  "finished_utc": "2026-08-10T11:42:12.777209+00:00"
+}

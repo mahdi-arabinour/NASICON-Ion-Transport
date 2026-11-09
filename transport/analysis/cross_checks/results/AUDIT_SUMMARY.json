@@ -1,0 +1,329 @@
+{
+  "R07": {
+    "n_compositions": 10,
+    "n_orderings": 100,
+    "generation_qc_pass": 100,
+    "relaxation_status_counts": {
+      "CONVERGED_QC_PASS": 92,
+      "CONVERGED_QC_REVIEW": 7,
+      "MAX_STEPS_QC_PASS": 1
+    },
+    "strict_converged_qc_pass": 92,
+    "energy_spread_range_meV_atom": [
+      2.0351,
+      5.8651
+    ],
+    "table": [
+      {
+        "candidate_id": "NASICON_C_93B191BDB2A419C1",
+        "formula": "Na3.45Ga0.05Zr1.95Si2.4P0.6O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 10,
+        "converged_qc_review": 0,
+        "max_steps_qc_pass": 0,
+        "energy_spread_meV_atom": "2.2082",
+        "n_strict_within_10meV": 10,
+        "best_ordering": "ORD04"
+      },
+      {
+        "candidate_id": "NASICON_C_610ACBF0099065DB",
+        "formula": "Na3.45In0.05Zr1.95Si2.4P0.6O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 10,
+        "converged_qc_review": 0,
+        "max_steps_qc_pass": 0,
+        "energy_spread_meV_atom": "2.3937",
+        "n_strict_within_10meV": 10,
+        "best_ordering": "ORD04"
+      },
+      {
+        "candidate_id": "NASICON_C_C7DFF1D7F26CAF3D",
+        "formula": "Na3.4Ca0.1Zr1.9Si2.2P0.8O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 10,
+        "converged_qc_review": 0,
+        "max_steps_qc_pass": 0,
+        "energy_spread_meV_atom": "4.0627",
+        "n_strict_within_10meV": 10,
+        "best_ordering": "ORD09"
+      },
+      {
+        "candidate_id": "NASICON_C_6AB9B2633213D5F3",
+        "formula": "Na3.4Hf1.9Zn0.1Si2.2P0.8O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 9,
+        "converged_qc_review": 1,
+        "max_steps_qc_pass": 0,
+        "energy_spread_meV_atom": "3.7613",
+        "n_strict_within_10meV": 9,
+        "best_ordering": "ORD09"
+      },
+      {
+        "candidate_id": "NASICON_C_FCCF06002B87AD68",
+        "formula": "Na3.4Y0.2Zr1.8Si2.2P0.8O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 10,
+        "converged_qc_review": 0,
+        "max_steps_qc_pass": 0,
+        "energy_spread_meV_atom": "5.8651",
+        "n_strict_within_10meV": 10,
+        "best_ordering": "ORD09"
+      },
+      {
+        "candidate_id": "NASICON_C_0D327B5C3BFCCC7A",
+        "formula": "Na3.3Ca0.05Zr1.95Si2.2P0.8O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 9,
+        "converged_qc_review": 0,
+        "max_steps_qc_pass": 1,
+        "energy_spread_meV_atom": "2.9182",
+        "n_strict_within_10meV": 9,
+        "best_ordering": "ORD10"
+      },
+      {
+        "candidate_id": "NASICON_C_2A0D2D9BC989869A",
+        "formula": "Na3.4Sr0.1Zr1.9Si2.2P0.8O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 9,
+        "converged_qc_review": 1,
+        "max_steps_qc_pass": 0,
+        "energy_spread_meV_atom": "3.1791",
+        "n_strict_within_10meV": 9,
+        "best_ordering": "ORD03"
+      },
+      {
+        "candidate_id": "NASICON_C_B22AA05DAC592DBA",
+        "formula": "Na3.3Ca0.05Hf1.95Si2.2P0.8O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 10,
+        "converged_qc_review": 0,
+        "max_steps_qc_pass": 0,
+        "energy_spread_meV_atom": "2.0351",
+        "n_strict_within_10meV": 10,
+        "best_ordering": "ORD07"
+      },
+      {
+        "candidate_id": "NASICON_C_48341557CE953483",
+        "formula": "Na3.4Ca0.1Hf1.9Si2.2P0.8O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 10,
+        "converged_qc_review": 0,
+        "max_steps_qc_pass": 0,
+        "energy_spread_meV_atom": "5.2080",
+        "n_strict_within_10meV": 10,
+        "best_ordering": "ORD09"
+      },
+      {
+        "candidate_id": "NASICON_C_242C194F1CBEDA7A",
+        "formula": "Na3.5Zn0.15Zr1.85Si2.2P0.8O12",
+        "n_generated": 10,
+        "strict_converged_qc_pass": 5,
+        "converged_qc_review": 5,
+        "max_steps_qc_pass": 0,
+        "energy_spread_meV_atom": "2.3589",
+        "n_strict_within_10meV": 5,
+        "best_ordering": "ORD01"
+      }
+    ],
+    "limit": "Within-composition CHGNet energies only; finite seed sample does not establish disordered free energies, thermodynamic phase stability or candidate-level uncertainty bounds."
+  },
+  "R10": {
+    "accepted_finalists": [
+      "F1",
+      "F2",
+      "F3",
+      "F5"
+    ],
+    "not_converged": [
+      "F4"
+    ],
+    "one_protocol_Ry": [
+      70,
+      560
+    ],
+    "gamma_sampling_all_four": true,
+    "f3_fixed_geometry_406atom_delta_meV_atom": 0.011063506201478886,
+    "f3_gamma_Ry": -21008.89276002,
+    "f3_k222_Ry": -21008.89309016,
+    "f3_k222_clean_termination": false,
+    "table": [
+      {
+        "finalist": "F1",
+        "atoms": 409,
+        "ecutwfc_Ry": 70,
+        "ecutrho_Ry": 560,
+        "kpoint": "Gamma",
+        "status": "BFGS accepted",
+        "SCF_force_correction_warning_count": 1,
+        "last_QE_kpoint_count": "1"
+      },
+      {
+        "finalist": "F2",
+        "atoms": 409,
+        "ecutwfc_Ry": 70,
+        "ecutrho_Ry": 560,
+        "kpoint": "Gamma",
+        "status": "BFGS accepted",
+        "SCF_force_correction_warning_count": 2,
+        "last_QE_kpoint_count": "1"
+      },
+      {
+        "finalist": "F3",
+        "atoms": 406,
+        "ecutwfc_Ry": 70,
+        "ecutrho_Ry": 560,
+        "kpoint": "Gamma",
+        "status": "BFGS accepted",
+        "SCF_force_correction_warning_count": 1,
+        "last_QE_kpoint_count": "1"
+      },
+      {
+        "finalist": "F5",
+        "atoms": 408,
+        "ecutwfc_Ry": 70,
+        "ecutrho_Ry": 560,
+        "kpoint": "Gamma",
+        "status": "BFGS accepted",
+        "SCF_force_correction_warning_count": 1,
+        "last_QE_kpoint_count": "1"
+      },
+      {
+        "finalist": "F4",
+        "atoms": 408,
+        "ecutwfc_Ry": "historical attempted",
+        "ecutrho_Ry": "historical attempted",
+        "kpoint": "historical attempted",
+        "status": "NO ACCEPTED BFGS",
+        "SCF_force_correction_warning_count": "not applicable",
+        "last_QE_kpoint_count": "not applicable"
+      }
+    ],
+    "limit": "F3 single-geometry k-point electronic energy sensitivity is not force/stress/relaxation convergence, not an ecut or pseudopotential test, and is not extrapolated to other finalists."
+  },
+  "R15": {
+    "material": [
+      "F2",
+      "F3"
+    ],
+    "seeds_per_material": 2,
+    "temperature_K": 800,
+    "production_ps": 20,
+    "independent_unit": "velocity seed / trajectory, not Na atoms or overlapping time origins",
+    "alpha2_full_separation_lag_range_ps": [
+      4.1,
+      12.8
+    ],
+    "n_tested_lags": 160,
+    "lag_table": [
+      {
+        "candidate": "F2",
+        "seed": "20260811",
+        "lag_ps": 4,
+        "alpha2_3D": "1.081780",
+        "fraction_displacement_gt4A": "0.053936",
+        "fraction_displacement_gt6A": "0.002479",
+        "number_of_overlapping_events": 55269
+      },
+      {
+        "candidate": "F2",
+        "seed": "20260812",
+        "lag_ps": 4,
+        "alpha2_3D": "1.154647",
+        "fraction_displacement_gt4A": "0.046464",
+        "fraction_displacement_gt6A": "0.001502",
+        "number_of_overlapping_events": 55269
+      },
+      {
+        "candidate": "F3",
+        "seed": "20260811",
+        "lag_ps": 4,
+        "alpha2_3D": "1.140534",
+        "fraction_displacement_gt4A": "0.090247",
+        "fraction_displacement_gt6A": "0.011463",
+        "number_of_overlapping_events": 52866
+      },
+      {
+        "candidate": "F3",
+        "seed": "20260812",
+        "lag_ps": 4,
+        "alpha2_3D": "1.457045",
+        "fraction_displacement_gt4A": "0.096868",
+        "fraction_displacement_gt6A": "0.013600",
+        "number_of_overlapping_events": 52866
+      },
+      {
+        "candidate": "F2",
+        "seed": "20260811",
+        "lag_ps": 8,
+        "alpha2_3D": "0.741761",
+        "fraction_displacement_gt4A": "0.139429",
+        "fraction_displacement_gt6A": "0.012467",
+        "number_of_overlapping_events": 41469
+      },
+      {
+        "candidate": "F2",
+        "seed": "20260812",
+        "lag_ps": 8,
+        "alpha2_3D": "0.762934",
+        "fraction_displacement_gt4A": "0.107598",
+        "fraction_displacement_gt6A": "0.002532",
+        "number_of_overlapping_events": 41469
+      },
+      {
+        "candidate": "F3",
+        "seed": "20260811",
+        "lag_ps": 8,
+        "alpha2_3D": "1.085083",
+        "fraction_displacement_gt4A": "0.183558",
+        "fraction_displacement_gt6A": "0.039303",
+        "number_of_overlapping_events": 39666
+      },
+      {
+        "candidate": "F3",
+        "seed": "20260812",
+        "lag_ps": 8,
+        "alpha2_3D": "1.229265",
+        "fraction_displacement_gt4A": "0.209600",
+        "fraction_displacement_gt6A": "0.049135",
+        "number_of_overlapping_events": 39666
+      },
+      {
+        "candidate": "F2",
+        "seed": "20260811",
+        "lag_ps": 12,
+        "alpha2_3D": "0.723645",
+        "fraction_displacement_gt4A": "0.223897",
+        "fraction_displacement_gt6A": "0.048646",
+        "number_of_overlapping_events": 27669
+      },
+      {
+        "candidate": "F2",
+        "seed": "20260812",
+        "lag_ps": 12,
+        "alpha2_3D": "0.761370",
+        "fraction_displacement_gt4A": "0.165275",
+        "fraction_displacement_gt6A": "0.018541",
+        "number_of_overlapping_events": 27669
+      },
+      {
+        "candidate": "F3",
+        "seed": "20260811",
+        "lag_ps": 12,
+        "alpha2_3D": "0.927229",
+        "fraction_displacement_gt4A": "0.270800",
+        "fraction_displacement_gt6A": "0.056828",
+        "number_of_overlapping_events": 26466
+      },
+      {
+        "candidate": "F3",
+        "seed": "20260812",
+        "lag_ps": 12,
+        "alpha2_3D": "0.852044",
+        "fraction_displacement_gt4A": "0.312136",
+        "fraction_displacement_gt6A": "0.093932",
+        "number_of_overlapping_events": 26466
+      }
+    ],
+    "limit": "Observed ordering of two retained trajectories per material is descriptive; no formal significance or distinct hop-path claim; original 20260810 800K seed excluded from these specific saved descriptors."
+  }
+}

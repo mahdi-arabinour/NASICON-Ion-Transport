@@ -1,0 +1,12 @@
+{
+  "verified_45_members": 45,
+  "archive_count": 6,
+  "median_absolute_relative_D_diff": 3.318638602667848e-16,
+  "max_absolute_relative_D_diff": 1.1197458307704594e-15,
+  "D_matches_within_1pct": 45,
+  "sampling_assessments_match": 45,
+  "august_stored_TAMSD_matches": 15,
+  "august_TAMSD_references_available": 15,
+  "raw_frame_passes_completed": true,
+  "scientific_warning": "Raw-frame identity and numerical agreement do not establish long-time MD convergence, experimental conductivity, or DFT stability"
+}

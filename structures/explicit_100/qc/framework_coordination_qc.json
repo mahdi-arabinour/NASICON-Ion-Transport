@@ -1,0 +1,11 @@
+{
+  "M_O_cutoff_A": 2.45,
+  "M_coordination_counts": [
+    6
+  ],
+  "T_O_cutoff_A": 1.85,
+  "T_coordination_counts": [
+    4
+  ],
+  "interpretation": "Initial ordered structures preserve the parent framework connectivity before relaxation."
+}

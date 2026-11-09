@@ -1,0 +1,207 @@
+NASICON FRAMEWORK-STABILITY ANALYSIS
+PRE-ANALYSIS SCIENTIFIC PROTOCOL LOCK
+=====================================
+
+status=PROTOCOL_LOCKED_BEFORE_FRAMEWORK_STABILITY_RESULT_ACCESS
+
+raw_scope_manifest=validation/scientific_checks/framework/primary/reproducibility/FRAMEWORK_STABILITY_RAW_TRAJECTORY_SCOPE_30.tsv
+raw_scope_manifest_sha256=15789c10b92150ce9ad613e837e62f43b2544671b6c062fe06380d6315d1980a
+raw_data_scope_lock=validation/scientific_checks/framework/primary/reproducibility/FRAMEWORK_STABILITY_RAW_DATA_SCOPE_LOCK.txt
+raw_data_scope_lock_sha256=2069323b90662425eeddbd407b4e2f3b2fe5b7c235cabed7763aeeda0af74d02
+raw_data_scope_hash_manifest_sha256=7ed598f576e593ff281c56ff7a27013356c57c3e3a91bc3f02549b1d60a287a4
+
+candidate_set=F1,F2,F3,F4,F5
+nominal_temperatures_K=600,800,1000
+framework_raw_seeds=20260811,20260812
+independent_seed_count_per_candidate_temperature=2
+trajectory_count=30
+
+historical_transport_seed=20260810
+historical_seed_framework_coordinate_metrics=NOT_COMPUTABLE
+historical_seed_framework_metric_imputation_allowed=NO
+historical_seed_framework_metric_reconstruction_allowed=NO
+new_MD_to_replace_historical_seed_allowed=NO
+
+trajectory_expected_frame_count=1251
+stored_frame_interval_ps=0.02
+trajectory_time_range_ps=0.00_to_25.00
+
+equilibration_window_ps=0.00_to_5.00
+production_window_ps=5.00_to_25.00
+
+production_reference_frame_index=250
+production_reference_time_ps=5.00
+
+post_reference_analysis_first_frame_index=251
+post_reference_analysis_last_frame_index=1250
+post_reference_analysis_first_time_ps=5.02
+post_reference_analysis_last_time_ps=25.00
+post_reference_analyzed_frame_count=1000
+
+all_available_post_reference_stored_frames_used=YES
+time_subsampling_allowed=NO
+posthoc_frame_exclusion_allowed=NO
+
+framework_atom_definition=ALL_NON_NA_ATOMS
+na_atoms_in_framework_stability_metrics=NO
+
+framework_atom_identity_and_order_must_be_constant=YES
+trajectory_sha256_must_match_raw_scope_manifest=YES
+trajectory_frame_count_must_equal_1251=YES
+cell_must_be_constant_within_numerical_tolerance=YES
+
+periodic_boundary_conditions=XYZ
+periodic_displacement_algorithm=ASE_FIND_MIC
+whole_framework_translation_removed=YES
+translation_definition=ARITHMETIC_MEAN_OF_FRAMEWORK_MIC_DISPLACEMENT_VECTORS
+
+rotational_alignment_allowed=NO
+kabsch_alignment_allowed=NO
+cell_rescaling_allowed=NO
+affine_deformation_removal_allowed=NO
+
+reference_coordinates=FRAME_250_AT_5.00_PS_FOR_EACH_TRAJECTORY
+
+RMSD_DEFINITION_BEGIN
+For each post-reference frame t and each non-Na framework atom i:
+
+  raw displacement:
+      v_i(t) = r_i(t) - r_i(reference)
+
+  periodic displacement:
+      m_i(t) = minimum-image form of v_i(t)
+      using ASE ase.geometry.find_mic with the fixed trajectory cell.
+
+  uniform framework translation:
+      c(t) = arithmetic mean_i[m_i(t)]
+
+  translation-corrected displacement:
+      u_i(t) = m_i(t) - c(t)
+
+  framework RMSD:
+      RMSD(t) = sqrt(mean_i(||u_i(t)||^2))
+
+No rotation, structural fitting, strain fitting, or cell scaling is applied.
+RMSD_DEFINITION_END
+
+primary_framework_metric=TRANSLATION_CORRECTED_NON_NA_FRAMEWORK_RMSD
+
+trajectory_RMSD_outputs:
+  framework_rmsd_mean_A
+  framework_rmsd_p95_A
+  framework_rmsd_max_A
+  framework_rmsd_final_A
+
+RMSD_quantile_definition=NUMPY_QUANTILE_METHOD_LINEAR
+RMSD_reference_frame_excluded_from_summary=YES
+
+LOCAL_PAIR_DEFINITION_BEGIN
+A fixed local framework pair set is defined separately for each trajectory
+from its 5.00 ps reference frame.
+
+Eligible atoms:
+  all non-Na framework atoms
+
+Pair identity rule:
+  all unique i<j framework atom pairs
+
+Reference periodic distance:
+  d0_ij = minimum-image pair distance at frame 250
+
+Local reference pair:
+  d0_ij > 1.0e-8 Angstrom
+  AND
+  d0_ij <= 3.0 Angstrom
+
+The pair identities are frozen from the reference frame and are never
+reselected at later frames.
+
+For each post-reference frame:
+  d_ij(t) = minimum-image distance for the same frozen pair identity
+
+Absolute fractional local-pair distortion:
+  e_ij(t) = abs(d_ij(t) - d0_ij) / d0_ij
+LOCAL_PAIR_DEFINITION_END
+
+reference_local_pair_cutoff_A=3.0
+reference_local_pair_set_reselected_over_time=NO
+
+secondary_framework_metric=FIXED_REFERENCE_LOCAL_PAIR_FRACTIONAL_DISTORTION
+
+trajectory_local_pair_outputs:
+  reference_local_pair_count
+  local_pair_abs_fractional_distortion_mean
+  local_pair_abs_fractional_distortion_p95
+  local_pair_abs_fractional_distortion_max
+  local_pair_abs_fractional_distortion_final_mean
+
+local_pair_quantile_definition=NUMPY_QUANTILE_METHOD_LINEAR
+local_pair_reference_frame_excluded_from_summary=YES
+
+RDF_primary_metric=NO
+coordination_number_primary_metric=NO
+site_assignment_analysis=NO
+hop_analysis=NO
+Na_diffusion_reanalysis=NO
+force_analysis=NO
+
+reason_RDF_not_primary=AVOID_MIXED_CHEMISTRY_GLOBAL_PAIR_HISTOGRAM_AND_POSTHOC_SHAPE_METRICS
+reason_coordination_not_primary=AVOID_ELEMENT_SPECIFIC_POSTHOC_CUTOFF_SELECTION
+reason_local_pair_metric_used=FIXED_REFERENCE_SHORT_RANGE_FRAMEWORK_TOPOLOGY_WITH_PREDECLARED_SINGLE_CUTOFF
+
+trajectory_is_descriptive_unit=YES
+independent_replicate_unit=SEED
+
+frame_level_values_are_independent_replicates=NO
+framework_atoms_are_independent_replicates=NO
+local_pairs_are_independent_replicates=NO
+
+candidate_temperature_aggregation=SEED_LEVEL
+
+For each candidate-temperature condition and each trajectory-level metric:
+  report seed20260811 value
+  report seed20260812 value
+  report arithmetic mean of the two seed values
+  report sample standard deviation across the two seed values with ddof=1
+
+formal_p_values_allowed=NO
+formal_significance_testing_allowed=NO
+confidence_interval_claims_allowed=NO
+
+pooling_across_temperatures_for_inference=NO
+pooling_across_candidates_for_inference=NO
+
+all_three_temperatures_must_be_reported=YES
+temperature_1000K_may_be_highlighted_as_stress_test=YES
+
+binary_numeric_stability_threshold_predeclared=NO
+posthoc_binary_threshold_creation_allowed=NO
+
+interpretation_rule=DESCRIPTIVE_ONLY
+interpretation_language=STRUCTURAL_STABILITY_OR_COHERENCE_SUPPORTED_BY_SMALL_AND_REPRODUCIBLE_FRAMEWORK_DISTORTION_VALUES_WITH_TEMPERATURE_TRENDS_REPORTED_EXPLICITLY
+
+uniform_zero_distortion_claim_allowed=NO
+perfect_framework_rigidity_claim_allowed=NO
+
+all_30_locked_trajectories_must_be_analyzed=YES
+scientific_result_based_trajectory_exclusion_allowed=NO
+scientific_result_based_seed_exclusion_allowed=NO
+scientific_result_based_candidate_exclusion_allowed=NO
+
+technical_failure_policy=STOP_AND_DOCUMENT
+technical_failure_trajectory_substitution_allowed=NO
+
+new_MD_run_allowed=NO
+new_QE_run_allowed=NO
+new_CHGNet_run_allowed=NO
+
+sealed_v2_modification_allowed=NO
+transport_lock_modification_allowed=NO
+force_validation_modification_allowed=NO
+
+framework_stability_results_viewed_before_protocol_lock=NO
+framework_stability_values_computed_before_protocol_lock=NO
+
+next_required_step=BUILD_AND_HASH_ANALYSIS_IMPLEMENTATION_BEFORE_FIRST_FRAMEWORK_STABILITY_RESULT_ACCESS
+
+protocol_created_utc=2026-10-06T16:21:35Z

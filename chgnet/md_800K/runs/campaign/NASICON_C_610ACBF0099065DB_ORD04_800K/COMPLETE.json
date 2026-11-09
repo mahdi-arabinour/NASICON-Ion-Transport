@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "candidate_id": "NASICON_C_610ACBF0099065DB",
+  "formula": "Na3.45In0.05Zr1.95Si2.4P0.6O12",
+  "structure_id": "NASICON_C_610ACBF0099065DB_ORD04",
+  "ordering_id": "ORD04",
+  "temperature_K": 800,
+  "trajectory_frames": 1251,
+  "total_steps": 12500,
+  "total_ps": 25.0,
+  "wall_s": 2526.183908224106,
+  "finished_utc": "2026-08-10T06:40:33.917308+00:00"
+}

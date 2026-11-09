@@ -1,0 +1,38 @@
+{
+  "description": "Frozen model input identity preserved across source locator and citation metadata amendments.",
+  "canonicalization": "SHA256(UTF-8 json.dumps(ordered list of CSV row dictionaries restricted to fields, ensure_ascii=False, separators=(comma,colon)))",
+  "checks_provenance_only": true,
+  "datasets": {
+    "data/literature/source_references.csv": {
+      "row_count": 122,
+      "fields": [
+        "record_id",
+        "composition",
+        "composition_key",
+        "conductivity_S_cm",
+        "temperature_C",
+        "conductivity_component",
+        "measurement_method",
+        "doi",
+        "evidence_class"
+      ],
+      "sha256": "4870386c363f8b9306a3a1f6579ffda32d39e35402552b73ffba4e9f90b4df0a"
+    },
+    "data/literature/source_attribution_crosswalk.csv": {
+      "row_count": 122,
+      "fields": [
+        "record_id",
+        "composition",
+        "composition_key",
+        "conductivity_S_cm",
+        "temperature_C",
+        "conductivity_component",
+        "evidence_class",
+        "archived_ledger_doi",
+        "model_source_doi",
+        "model_target_doi_group"
+      ],
+      "sha256": "426ada010853cef76b6a03cd178141f4eaae2294981f5a60f23366c479089656"
+    }
+  }
+}

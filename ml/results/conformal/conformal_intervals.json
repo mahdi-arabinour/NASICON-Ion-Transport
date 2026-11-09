@@ -1,0 +1,12 @@
+{
+  "model": "equal-weight Extra Trees/XGBoost blend",
+  "method": "nested chemistry-group split conformal; maximum absolute residual per calibration chemistry group",
+  "evaluation": "outer chemistry groups excluded from model selection, fitting, and interval calibration",
+  "n_repeats": 10,
+  "coverage80_mean": 0.9448598130841122,
+  "coverage80_sd": 0.02970139921882375,
+  "coverage90_mean": 0.9448598130841122,
+  "coverage90_sd": 0.02970139921882375,
+  "q80_log10_median": 0.9685516100704628,
+  "q90_log10_median": 0.9685516100704628
+}

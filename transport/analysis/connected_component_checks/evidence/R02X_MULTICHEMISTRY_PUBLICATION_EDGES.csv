@@ -1,0 +1,17 @@
+doi,n_targets,n_chemistry_keys,chemistries,in_largest
+10.1039/d5eb00075k,5,3,Sc-Zn-Zr;Sc-Zr;Zr,True
+10.1039/d5ta00826c,3,3,Al-Y-Zr;Sc-Zr;Zr,True
+10.1002/aenm.201601196,5,2,La-Zr;Zr,True
+10.1002/aenm.201902373,5,2,Al-Zr;Mg-Zr,True
+10.1039/d5ta06508a,5,2,Ta-Zr;Zr,True
+10.1002/aenm.202402891,4,2,Al-Zr;Zr,True
+10.1016/j.ensm.2024.103973,4,2,Al-Zr;Zn-Zr,True
+10.1021/acs.chemmater.6b02059,3,2,Sc-Zr;Zr,True
+10.1021/acs.jpcc.1c06968,3,2,Ce-Sc-Zr;Sc-Zr,True
+10.1016/j.jpowsour.2023.233092,2,2,Mg-Zr;Zr,True
+10.1021/acs.jpcc.0c00543,2,2,Sc-Yb-Zr;Sc-Zr,True
+10.1021/acsenergylett.0c01432,2,2,Zn-Zr;Zr,True
+10.1038/srep32330,2,2,Ba-Zr;Mg-Zr,True
+10.1038/s41467-023-40669-0,9,7,Ca-Hf;Hf-Mg;Hf-Sc;Hf-Sc-Zr;Hf-Zr;In-Sc;Sc-Y,False
+10.1007/s43673-024-00131-9,3,3,Cu-Zr;Fe-Zr;Nd-Zr,False
+10.1016/j.cej.2021.130899,3,3,Eu-Zr;Lu-Zr;Pr-Zr,False

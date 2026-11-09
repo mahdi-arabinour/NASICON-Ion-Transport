@@ -1,0 +1,6 @@
+finalist_label,candidate_id,formula,ordering_id,selection_basis
+F1,NASICON_C_610ACBF0099065DB,Na3.45In0.05Zr1.95Si2.4P0.6O12,ORD04,ML consensus plus static robustness
+F2,NASICON_C_93B191BDB2A419C1,Na3.45Ga0.05Zr1.95Si2.4P0.6O12,ORD04,Top 800K mobility plus static robustness and Ga-In contrast
+F3,NASICON_C_0D327B5C3BFCCC7A,Na3.3Ca0.05Zr1.95Si2.2P0.8O12,ORD10,Balanced ML static and MD evidence
+F4,NASICON_C_C7DFF1D7F26CAF3D,Na3.4Ca0.1Zr1.9Si2.2P0.8O12,ORD09,High 800K mobility and Ca loading contrast
+F5,NASICON_C_6AB9B2633213D5F3,Na3.4Hf1.9Zn0.1Si2.2P0.8O12,ORD09,High 800K mobility and distinct Hf-Zn chemistry

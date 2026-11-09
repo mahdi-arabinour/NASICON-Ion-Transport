@@ -1,0 +1,6 @@
+exit_code=2
+end_utc=2026-08-19T12:53:52Z
+scf_convergence_marker=YES
+final_energy_marker=YES
+!    total energy              =  -21008.89309016 Ry
+job_done_marker=NO

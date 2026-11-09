@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "candidate_id": "NASICON_C_B22AA05DAC592DBA",
+  "formula": "Na3.3Ca0.05Hf1.95Si2.2P0.8O12",
+  "structure_id": "NASICON_C_B22AA05DAC592DBA_ORD07",
+  "ordering_id": "ORD07",
+  "temperature_K": 800,
+  "trajectory_frames": 1251,
+  "total_steps": 12500,
+  "total_ps": 25.0,
+  "wall_s": 2664.3939702510834,
+  "finished_utc": "2026-08-10T10:58:02.898395+00:00"
+}

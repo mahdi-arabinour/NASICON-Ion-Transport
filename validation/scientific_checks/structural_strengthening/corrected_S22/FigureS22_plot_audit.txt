@@ -1,0 +1,16 @@
+====================================================================================
+AUTHORITATIVE FIGURE S22 PLOT
+====================================================================================
+PDF=NOT_DISTRIBUTED:FigureS22_authoritative_CuKa_fingerprints.pdf
+PDF_SHA256=0561eadca17ce0216af115335b541bef33854bce618ef19c6057f69c79e5dc02
+PNG=NOT_DISTRIBUTED:FigureS22_authoritative_CuKa_fingerprints.png
+PNG_SHA256=8efc239ca669112af86d520c8f21b5d8e83466f5469cbde3d346a15bcb44b8a3
+CAPTION=validation/scientific_checks/structural_strengthening/corrected_S22/FigureS22_caption.txt
+CAPTION_SHA256=72c3cd975f9ae21fbc8c98dcbf829276251f322125f5044470a0d4845bdcffd7
+ROOT_SEAL_SHA256=8c80fe31350bf62a5cb636f7be4c95114c0ab790b7f67c5dcaafc07b62a3e3f5
+V2_FILES=1343
+SCIENTIFIC_SIMULATION_RUN=NO
+CPU_POSTPROCESSING_ONLY=YES
+SEALED_V2_MODIFIED=NO
+FIGURES22_REGENERATION=PASS
+====================================================================================

@@ -1,0 +1,177 @@
+{
+  "database": "Crystallography Open Database",
+  "host": "sql.crystallography.net",
+  "query_timestamp_utc": "2026-08-09T04:26:13.446895+00:00",
+  "queries": [
+    {
+      "candidate_id": "NASICON_C_93B191BDB2A419C1",
+      "formula": "Na3.45Ga0.05Zr1.95Si2.4P0.6O12",
+      "elements": [
+        "Ga",
+        "Na",
+        "O",
+        "P",
+        "Si",
+        "Zr"
+      ],
+      "status": "complete",
+      "candidate_pool": 0,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    },
+    {
+      "candidate_id": "NASICON_C_610ACBF0099065DB",
+      "formula": "Na3.45In0.05Zr1.95Si2.4P0.6O12",
+      "elements": [
+        "In",
+        "Na",
+        "O",
+        "P",
+        "Si",
+        "Zr"
+      ],
+      "status": "complete",
+      "candidate_pool": 0,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    },
+    {
+      "candidate_id": "NASICON_C_C7DFF1D7F26CAF3D",
+      "formula": "Na3.4Ca0.1Zr1.9Si2.2P0.8O12",
+      "elements": [
+        "Ca",
+        "Na",
+        "O",
+        "P",
+        "Si",
+        "Zr"
+      ],
+      "status": "complete",
+      "candidate_pool": 5,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    },
+    {
+      "candidate_id": "NASICON_C_6AB9B2633213D5F3",
+      "formula": "Na3.4Hf1.9Zn0.1Si2.2P0.8O12",
+      "elements": [
+        "Hf",
+        "Na",
+        "O",
+        "P",
+        "Si",
+        "Zn"
+      ],
+      "status": "complete",
+      "candidate_pool": 0,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    },
+    {
+      "candidate_id": "NASICON_C_FCCF06002B87AD68",
+      "formula": "Na3.4Y0.2Zr1.8Si2.2P0.8O12",
+      "elements": [
+        "Na",
+        "O",
+        "P",
+        "Si",
+        "Y",
+        "Zr"
+      ],
+      "status": "complete",
+      "candidate_pool": 0,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    },
+    {
+      "candidate_id": "NASICON_C_0D327B5C3BFCCC7A",
+      "formula": "Na3.3Ca0.05Zr1.95Si2.2P0.8O12",
+      "elements": [
+        "Ca",
+        "Na",
+        "O",
+        "P",
+        "Si",
+        "Zr"
+      ],
+      "status": "complete",
+      "candidate_pool": 5,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    },
+    {
+      "candidate_id": "NASICON_C_2A0D2D9BC989869A",
+      "formula": "Na3.4Sr0.1Zr1.9Si2.2P0.8O12",
+      "elements": [
+        "Na",
+        "O",
+        "P",
+        "Si",
+        "Sr",
+        "Zr"
+      ],
+      "status": "complete",
+      "candidate_pool": 3,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    },
+    {
+      "candidate_id": "NASICON_C_B22AA05DAC592DBA",
+      "formula": "Na3.3Ca0.05Hf1.95Si2.2P0.8O12",
+      "elements": [
+        "Ca",
+        "Hf",
+        "Na",
+        "O",
+        "P",
+        "Si"
+      ],
+      "status": "complete",
+      "candidate_pool": 0,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    },
+    {
+      "candidate_id": "NASICON_C_48341557CE953483",
+      "formula": "Na3.4Ca0.1Hf1.9Si2.2P0.8O12",
+      "elements": [
+        "Ca",
+        "Hf",
+        "Na",
+        "O",
+        "P",
+        "Si"
+      ],
+      "status": "complete",
+      "candidate_pool": 0,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    },
+    {
+      "candidate_id": "NASICON_C_242C194F1CBEDA7A",
+      "formula": "Na3.5Zn0.15Zr1.85Si2.2P0.8O12",
+      "elements": [
+        "Na",
+        "O",
+        "P",
+        "Si",
+        "Zn",
+        "Zr"
+      ],
+      "status": "complete",
+      "candidate_pool": 0,
+      "same_system_entries": 0,
+      "exact_hits": 0,
+      "error": ""
+    }
+  ]
+}

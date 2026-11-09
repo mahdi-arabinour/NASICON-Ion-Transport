@@ -1,0 +1,60 @@
+======================================================================================
+FIGURE 6 - CHGNET -> DFT STRUCTURAL VALIDATION
+======================================================================================
+
+F1
+  DELTA_VOLUME_PCT=-0.574366
+  RMS_PRINCIPAL_STRAIN_PCT=0.285576
+  ALL_ATOM_RMS_A=0.024745710
+  NA_RMS_A=0.018551272
+  FRAMEWORK_RMS_A=0.025822066
+
+F2
+  DELTA_VOLUME_PCT=-0.666978
+  RMS_PRINCIPAL_STRAIN_PCT=0.385518
+  ALL_ATOM_RMS_A=0.035027581
+  NA_RMS_A=0.050709038
+  FRAMEWORK_RMS_A=0.030888218
+
+F3
+  DELTA_VOLUME_PCT=-0.700581
+  RMS_PRINCIPAL_STRAIN_PCT=0.374472
+  ALL_ATOM_RMS_A=0.026899616
+  NA_RMS_A=0.022220159
+  FRAMEWORK_RMS_A=0.027716566
+
+F5
+  DELTA_VOLUME_PCT=+0.675940
+  RMS_PRINCIPAL_STRAIN_PCT=0.487098
+  ALL_ATOM_RMS_A=0.025302584
+  NA_RMS_A=0.022522816
+  FRAMEWORK_RMS_A=0.025822654
+
+SUMMARY
+MAX_ABS_VOLUME_CHANGE_PCT=0.700581
+MAX_RMS_PRINCIPAL_STRAIN_PCT=0.487098
+MAX_ALL_ATOM_RMS_A=0.035027581
+MAX_FRAMEWORK_RMS_A=0.030888218
+MAX_NA_RMS=F2:0.050709038
+
+VALIDATION_GATES
+exact_finalists = PASS
+all_abs_volume_change_below_1pct = PASS
+all_rms_principal_strain_below_1pct = PASS
+all_all_atom_rms_below_0p1A = PASS
+all_framework_rms_below_0p1A = PASS
+
+OUTPUTS
+Figure6_authoritative_source_metrics.csv 39dc2f1af0fb5fbfb4506bb9978be3baa8c2a96b1e0317dd587c546c8c4971ec
+Figure6_CHGNet_to_DFT_structural_validation.pdf eb24ad3cc62e40b465b0bb636538618735bb8881d4642a7902cfbe632bf03769
+Figure6_CHGNet_to_DFT_structural_validation.png 21c38076aaae659c860aa4472cd4289e240d254b99363a2e076d2fe7e84e8180
+Figure6_caption.txt fc9d87d57df1bb11aefedfba139c94b267ed1f91d2084b1444e9fe4affbaed63
+Figure6_generation_report.txt 040df16b0ed0bd3f54661a85be8df8394bc00b39a68f0b8f6dab240a008dfd4c
+
+ROOT_SEAL_SHA256=8c80fe31350bf62a5cb636f7be4c95114c0ab790b7f67c5dcaafc07b62a3e3f5
+V2_FILES=1343
+SCIENTIFIC_SIMULATION_RUN=NO
+CPU_POSTPROCESSING_ONLY=YES
+SEALED_V2_MODIFIED=NO
+FIGURE6_REGENERATION=PASS
+======================================================================================

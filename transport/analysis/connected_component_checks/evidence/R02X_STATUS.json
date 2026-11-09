@@ -1,0 +1,51 @@
+{
+  "study": "R02 joint chemistry-publication connected group structure",
+  "source": "data/curated/analysis_dataset.csv",
+  "n_targets": 107,
+  "n_components": 19,
+  "largest_component_n": 55,
+  "largest_component_fraction": 0.514018691588785,
+  "largest_component_chemistries": 12,
+  "largest_component_dois": 28,
+  "singleton_components": 11,
+  "n_unique_chemistries": 40,
+  "n_unique_source_dois": 47,
+  "multi_doi_target_n": 8,
+  "multi_chem_doi_n": 16,
+  "largest_component_single_token_disconnect_count": 12,
+  "single_token_disconnects_must_not_be_removed_from_validation": true,
+  "connected_component_partition_matches_frozen": true,
+  "loco_fixed_ensemble_post_selection": {
+    "overall_target_weighted_r2": 0.6229084188386544,
+    "overall_target_weighted_mae": 0.3035988338163131,
+    "overall_baseline_mae": 0.5033031659796816,
+    "group_equal_mae": 0.3255986000345189,
+    "group_equal_baseline_mae": 0.4060949896640298,
+    "components_model_better_than_baseline": 11,
+    "components_model_worse_than_baseline": 8,
+    "components_with_multiple_targets": 8,
+    "group_equal_mae_without_55": 0.3283597454801511,
+    "group_equal_baseline_mae_without_55": 0.39892735200674856,
+    "group_equal_mae_non_singleton": 0.2909421251501228,
+    "group_equal_baseline_non_singleton": 0.42127881589448557,
+    "component_cluster_bootstrap_baseline_minus_model_mae_quantiles_2p5_50_97p5": [
+      -0.04126585708725536,
+      0.07811035126630064,
+      0.21439245693699724
+    ],
+    "sign_test_two_sided_p_descriptive": 0.6476058959960938,
+    "largest_component_model_mae": 0.27589798201313886,
+    "largest_component_r2": 0.6001480215755713
+  },
+  "interpretation": "A fixed-model post-selection diagnostic on the same 107 targets, not nested model selection or new external chemical-family generalization.",
+  "prior_nested_repeats_untouched": true,
+  "no_chgnet_dft_md_simulations": true,
+  "frozen_input_sha256": {
+    "data/curated/analysis_dataset.csv": "9eb421cec0a524a27c4ed24a3d44374e3546946b12be64eefe27a064cee26a08",
+    "ml/results/grouped_validation/analysis_features.csv": "7e1ed2130e163fdf9c91504f29622d768aeae69ded67055522e5647d32acca3a",
+    "data/literature/source_references.csv": "0e8f19d089971becbd897f7fcc5a1bd60f63c2313d73f18d2f4940fa1b7ed53e",
+    "r02_20261024/evidence/R02_COMPONENT_MEMBERS_107.csv": "cbb14e379b40970e9c90164d97935e0f6211c21d4ce427c460a70de70f4f641f",
+    "ml/scripts/modeling.py": "a5270398fe9db6e420c1a59786ca687617c1311fa3bf8261c5a41c9ab2152cb4",
+    "ml/scripts/generate_features.py": "f6f0442a9fdf07b141922a65e3102b7be122d7444e44040e5672cbc3607194af"
+  }
+}

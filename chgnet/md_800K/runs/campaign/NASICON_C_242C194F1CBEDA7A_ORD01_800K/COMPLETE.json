@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "candidate_id": "NASICON_C_242C194F1CBEDA7A",
+  "formula": "Na3.5Zn0.15Zr1.85Si2.2P0.8O12",
+  "structure_id": "NASICON_C_242C194F1CBEDA7A_ORD01",
+  "ordering_id": "ORD01",
+  "temperature_K": 800,
+  "trajectory_frames": 1251,
+  "total_steps": 12500,
+  "total_ps": 25.0,
+  "wall_s": 2594.4152863025665,
+  "finished_utc": "2026-08-10T12:25:27.496338+00:00"
+}

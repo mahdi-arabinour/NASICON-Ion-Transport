@@ -1,0 +1,91 @@
+{
+  "baseline": "NASICON_122_R01_FINAL_INTEGRATED_VERIFIED_20261024.tar.gz",
+  "scheme": "chemistry_publication_connected",
+  "n_source_measurements": 122,
+  "n_targets": 107,
+  "n_connected_groups": 19,
+  "singleton_groups": 11,
+  "largest_group_id": 0,
+  "largest_group_n": 55,
+  "largest_group_fraction": 0.514018691588785,
+  "largest_group_n_chemistry_families": 12,
+  "largest_group_n_source_dois": 28,
+  "five_repeat_nested": {
+    "r2_mean": 0.5941517642576098,
+    "r2_sd_over_repeats": 0.02288046333302333,
+    "mae_mean": 0.3062081218841986,
+    "n_repeats": 5
+  },
+  "nested_fold_audit": {
+    "n_folds": 25,
+    "test_min": 4,
+    "test_max": 71,
+    "train_min": 36,
+    "train_max": 103,
+    "folds_with_largest_component": 5,
+    "chemistry_and_doi_overlap_count": 0
+  },
+  "fixed_parameter_oof": {
+    "all_107": {
+      "n_targets": 107,
+      "r2_mean": 0.6063647502381062,
+      "r2_sd_over_repeats": 0.02408771670677452,
+      "mae_mean": 0.30556692816456343,
+      "mae_sd_over_repeats": 0.012189308758364126,
+      "baseline_mae_mean": 0.5111334031786043,
+      "min_r2_across_repeats": 0.574461501368923,
+      "max_r2_across_repeats": 0.643232109445643
+    },
+    "largest_55": {
+      "n_targets": 55,
+      "r2_mean": 0.5877584893821248,
+      "r2_sd_over_repeats": 0.019474151879721815,
+      "mae_mean": 0.2770084958901499,
+      "mae_sd_over_repeats": 0.015816403502497446,
+      "baseline_mae_mean": 0.5458260226923751,
+      "min_r2_across_repeats": 0.5549232146701042,
+      "max_r2_across_repeats": 0.6084580373117658
+    },
+    "other_52": {
+      "n_targets": 52,
+      "r2_mean": 0.5918053042226993,
+      "r2_sd_over_repeats": 0.03768510347005409,
+      "mae_mean": 0.33577296230096226,
+      "mae_sd_over_repeats": 0.015083033538715514,
+      "baseline_mae_mean": 0.474439286385193,
+      "min_r2_across_repeats": 0.5187339849407259,
+      "max_r2_across_repeats": 0.6502441191564085
+    }
+  },
+  "equal_weighted_group_mae": 0.3195758416682604,
+  "equal_weighted_group_mae_sd_over_10_repeats": 0.020175396200880172,
+  "equal_weighted_baseline_mae": 0.4074380317944657,
+  "n_groups_better_than_training_mean_mae": 11,
+  "n_groups_worse_than_training_mean_mae": 8,
+  "posthoc_52_train_55_test_refit": {
+    "fixed_ET_XGB": {
+      "r2": 0.5969868935005135,
+      "mae": 0.2772873154848696,
+      "rmse": 0.3702853564553235
+    },
+    "train_mean": {
+      "r2": -0.1911886173577046,
+      "mae": 0.5351124674950928,
+      "rmse": 0.6366008582571422
+    }
+  },
+  "test_scope_note": "Nested 5-repeat group-level OOF predictions are not retained for joint-connected scheme. Fixed 10-repeat OOF group breakdown cannot be advertised as nested; post hoc 52/55 refit is not an untouched test.",
+  "no_model_fitting_done": true,
+  "no_original_research_files_modified": true,
+  "input_sha256": {
+    "targets": "9eb421cec0a524a27c4ed24a3d44374e3546946b12be64eefe27a064cee26a08",
+    "fixed_oof": "dc7dd10f3d0569765bc00918aab4c3b52f8962352a6fa8489bf7c48d840fe532",
+    "nested_repeats": "702a0305554b9cbcc1154ca3e34518c55d490521e841f0e163ed08e2870213c5",
+    "split_folds": "77713bd4094e17c8e30dbe7c753f4fc2ad0e7dd2a6bbcf820433f4028429e496",
+    "split_summary": "8d67eb4006a94b91788aa9cf460271300592b8e7153baa98b3540c5d138c0ed4",
+    "previous_oof_summary": "ac29ef7b21472943d3abcd792f58869563016c8bd6d5d178e707e1d68aba3d45",
+    "previous_component_errors": "99f950abdbc00d6dbc49c77fd1bc69f0faa72df9af85e549a2ce392fca51ba7a",
+    "previous_group_balanced": "05a5487037f377918036931b273fae2f339f8d97b529cabc9573c756dd60793f",
+    "previous_heldout": "eafb0cf58931282edcc99699ebdc394ee588485906dfe5663a42d9ae8aeeb6f6"
+  }
+}

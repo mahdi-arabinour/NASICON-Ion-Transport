@@ -1,0 +1,45 @@
+NASICON pre-CHGNet reproducibility versions
+==========================================
+
+Core ML + figure environment tested for this release
+----------------------------------------------------
+Python               3.13.5
+numpy                2.3.5
+pandas               2.2.3
+scipy                1.17.0
+scikit-learn         1.8.0
+xgboost              3.1.3
+matplotlib           3.10.8
+shap                 0.50.0
+pytest               9.0.2
+
+Structure-generation/QC library tested for this release
+--------------------------------------------------------
+gemmi                0.7.4
+
+CHGNet production environment
+-----------------------------
+Recommended Python    3.12
+numpy                 1.26.4
+chgnet package        0.3.8
+CHGNet checkpoint     0.3.0
+optimizer             FIRE
+cell filter           FrechetCellFilter
+force criterion       0.05 eV/Angstrom
+maximum steps         1000
+full-cell relaxation  yes
+
+GPU PyTorch note
+----------------
+PyTorch is CUDA-driver/toolkit dependent and should be installed using the
+wheel appropriate to the compute host before installing requirements-chgnet.txt.
+Every CHGNet result JSON records the actual torch, numpy, ase, pymatgen, and
+chgnet package versions used at runtime. The worker refuses to run if the
+loaded CHGNet model checkpoint is not 0.3.0.
+
+Novelty/database note
+---------------------
+The fixed novelty/database audit outputs are part of the release. Live API
+re-querying is optional and depends on external provider compatibility; those
+provider clients are therefore kept in environment/requirements-novelty.txt
+rather than treated as part of the fixed ML/CHGNet numerical environment.

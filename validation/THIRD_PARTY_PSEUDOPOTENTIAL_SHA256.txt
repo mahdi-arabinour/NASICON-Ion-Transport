@@ -1,0 +1,11 @@
+# Included original SSSP pseudopotentials; source-verified SHA-256 values.
+5887acb75823f7f92df1b3117fece4e43498cafccaaaf9cfa653615af1a20d6e  dft/frozen_inputs/pseudopotentials/Ca_pbe_v1.uspp.F.UPF
+cf8a2be9b30552dd9bb12304d2aa96978e5d10636ca562b42d5a37dc385acd15  dft/frozen_inputs/pseudopotentials/Ga.pbe-dn-kjpaw_psl.1.0.0.UPF
+f019947b40f1831f9bd44a630e9445a07c1e864ce81f0ac6286035a1e0c2080b  dft/frozen_inputs/pseudopotentials/Hf-sp.oncvpsp.upf
+ac76860606654bf63d2950129329ee50267d50ad92296728a7d42e9355bcfb39  dft/frozen_inputs/pseudopotentials/In.pbe-dn-rrkjus_psl.0.2.2.UPF
+7c4b6ed541f83d0afdf5c1d3a8c611340f073f3e2b11e95b7963bb2ee26929aa  dft/frozen_inputs/pseudopotentials/O.pbe-n-kjpaw_psl.0.1.UPF
+2d112dfec2e2d9b75a971574d9116aa92249988177791659bbcd2ba15f23c20c  dft/frozen_inputs/pseudopotentials/P.pbe-n-rrkjus_psl.1.0.0.UPF
+ae3aefd0811f9499dbc4a72f1f9ae02ef4fc7f3568bf6f559b68668719c69e2b  dft/frozen_inputs/pseudopotentials/Si.pbe-n-rrkjus_psl.1.0.0.UPF
+7710c776159022cdfa14188f04942712811d9a24ad0e74db5ce7c3bdfb95dbbf  dft/frozen_inputs/pseudopotentials/Zn_pbe_v1.uspp.F.UPF
+d56e2997788a4b3d90bb829416161ff9eb6ccdfe377cb52acfbdd2175f4b4acf  dft/frozen_inputs/pseudopotentials/Zr_pbe_v1.uspp.F.UPF
+f84820c4280d21603bd50ae76a08e15c26864391ea055cf50affc4aedefc8f87  dft/frozen_inputs/pseudopotentials/na_pbe_v1.5.uspp.F.UPF

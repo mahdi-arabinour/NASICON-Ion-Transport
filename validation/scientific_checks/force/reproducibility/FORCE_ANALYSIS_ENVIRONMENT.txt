@@ -1,0 +1,9 @@
+python_version=3.12.15
+numpy_version=1.26.4
+ase_version=3.29.0
+environment_validation=PASS
+python_binary=NOT_DISTRIBUTED:python3.12
+python_site_packages=NOT_DISTRIBUTED:site-packages
+force_reader_role=retained_ASE_trajectory_reader_only
+chgnet_model_rerun=NO
+old_ebs_read_only=YES

@@ -1,0 +1,34 @@
+NASICON FINITE-T FORCE VALIDATION
+EXECUTION OUTPUT LOCK
+=====================
+
+purpose=freeze_exact_preselected_DFT_outputs_before_force_agreement_analysis
+
+protocol_lock_sha256=15034b72b63d9f47f29032b17409f6bbfd979782de27e4be1ecb597ecadecfdd
+snapshot_manifest_sha256=4787b499c50574ea7f28dcd7c47cf65cfe642afa32c6585c40b27e2834ef8c40
+queue_complete_sha256=efd9d5e38ef375dc5fabf13aff537b9b08bcd9267eef5cba50d95c152458c7a9
+progress_sha256=88f33229688fc44deee57da59a1de1efad84e4698d7841fdfcad56370b52fd33
+
+locked_qe_output_count=12
+pilot_count=1
+remaining_queue_count=11
+
+all_12_scf_converged=YES
+all_12_qe_job_done=YES
+all_12_primary_160_step_inputs_sufficient=YES
+locked_rescue_used=NO
+snapshot_substitution_used=NO
+
+all_12_outputs_live_s3_byte_verified=YES
+
+chgnet_force_values_inspected_before_execution_lock=NO
+dft_force_values_displayed_before_execution_lock=NO
+force_errors_inspected_before_execution_lock=NO
+
+future_force_analysis_must_use_exactly_these_12_outputs=YES
+posthoc_snapshot_replacement_allowed=NO
+
+old_ebs_read_only=YES
+sealed_v2_modified=NO
+
+lock_created_utc=2026-10-06T14:35:13Z

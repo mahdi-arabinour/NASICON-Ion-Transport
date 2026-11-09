@@ -1,0 +1,37 @@
+NASICON FINITE-T FORCE VALIDATION
+LOCKED FORCE ANALYSIS METHOD RECORD
+===================================
+
+dft_reference=Quantum_ESPRESSO_retained_single_point_outputs
+chgnet_reference=original_stored_SinglePointCalculator_forces_from_retained_MD_trajectory
+chgnet_rerun=NO
+
+ry_per_bohr_to_eV_per_A=25.71103354524032
+
+delta_force_definition=CHGNet_minus_DFT
+force_posthoc_shift=NO
+mean_force_subtraction=NO
+force_rescaling=NO
+
+snapshot_metric_all_component_MAE=mean_abs_delta_over_3N_cartesian_components
+snapshot_metric_all_component_RMSE=sqrt_mean_delta_squared_over_3N_cartesian_components
+snapshot_metric_Na_component_MAE=mean_abs_delta_over_Na_cartesian_components
+snapshot_metric_Na_component_RMSE=sqrt_mean_delta_squared_over_Na_cartesian_components
+snapshot_metric_global_flattened_cosine=cosine_between_raw_CHGNet_and_DFT_3N_force_vectors
+snapshot_metric_max_atom_vector_error=max_atom_norm_of_CHGNet_minus_DFT
+
+seed_summary=arithmetic_mean_of_three_prelocked_snapshot_metrics
+composition_summary=both_seed_means_plus_arithmetic_mean_and_sample_SD_ddof1
+independent_replicate_unit=MD_seed
+snapshots_per_seed=3
+independent_seed_count_per_composition=2
+formal_p_values=NOT_COMPUTED
+significance_claims=NOT_MADE
+
+trajectory_QE_atom_order_validation=REQUIRED
+trajectory_QE_position_validation_tolerance_A=5e-12
+trajectory_QE_cell_validation_tolerance_A=5e-12
+
+posthoc_snapshot_replacement=NO
+old_ebs_modified=NO
+sealed_v2_modified=NO

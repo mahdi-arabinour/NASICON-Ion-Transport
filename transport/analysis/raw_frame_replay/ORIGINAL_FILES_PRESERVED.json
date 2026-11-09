@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "original_source_tar": "NASICON_122_MD_EXTENDED_REANALYSIS_20261022.tar.gz",
+  "counts": {
+    "original_directories": 231,
+    "original_files": 1360,
+    "original_byte_identical": 1360
+  },
+  "changed_original_paths": [],
+  "all_retained_original_files_bitwise_identical": true
+}

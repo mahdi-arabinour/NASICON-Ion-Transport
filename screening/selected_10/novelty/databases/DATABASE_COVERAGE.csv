@@ -1,0 +1,10 @@
+resource,layer,access,query_status,claim_scope,url
+Published literature,publication,public search,completed bounded exact-and-analogue search,Bounded literature prior-art assessment; no absolute-absence claim,https://scholar.google.com/
+Google Patents,patent prior art,public,completed broad and exact search,Broad NASICON substitution claims overlap several design axes; not an FTO opinion,https://patents.google.com/
+COD,experimental crystal structures,public,completed and positive-control validated,Exact-composition candidate query; completed non-hits are bounded observations,https://www.crystallography.net/cod/
+Materials Project,computed structures/thermodynamics,authenticated API,completed authenticated audit,Exact formula; chemical-system neighbors; stability metadata; and generated-structure matching,https://materialsproject.org/
+JARVIS-DFT,computed structures/properties,public OPTIMADE,completed public query,Exact candidate composition query under recorded protocol,https://jarvis.nist.gov/optimade/jarvisdft/
+AFLOW,computed structures/properties,public,completed; generic positive control passed,Exact candidate composition query under recorded protocol,https://aflow.org/
+NOMAD,computed/repository structures,public API,completed and positive-control validated,Exact candidate composition query under recorded protocol,https://nomad-lab.eu/
+Materials Project OPTIMADE,cross-check,public OPTIMADE,completed public query,Independent public-endpoint cross-check,https://www.optimade.org/providers-dashboard/
+OQMD,computed structures/thermodynamics,public API,unresolved intermittent HTTP 502,Provider failure is not interpreted as a candidate non-hit,https://oqmd.org/

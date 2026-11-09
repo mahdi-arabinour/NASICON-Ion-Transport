@@ -1,0 +1,37 @@
+R05 fixed-model refit completed chemistry_grouped repeat 0
+R05 fixed-model refit completed chemistry_grouped repeat 1
+R05 fixed-model refit completed chemistry_grouped repeat 2
+R05 fixed-model refit completed chemistry_grouped repeat 3
+R05 fixed-model refit completed chemistry_grouped repeat 4
+R05 fixed-model refit completed publication_grouped repeat 0
+R05 fixed-model refit completed publication_grouped repeat 1
+R05 fixed-model refit completed publication_grouped repeat 2
+R05 fixed-model refit completed publication_grouped repeat 3
+R05 fixed-model refit completed publication_grouped repeat 4
+R05 fixed-model refit completed chemistry_publication_connected repeat 0
+R05 fixed-model refit completed chemistry_publication_connected repeat 1
+R05 fixed-model refit completed chemistry_publication_connected repeat 2
+R05 fixed-model refit completed chemistry_publication_connected repeat 3
+R05 fixed-model refit completed chemistry_publication_connected repeat 4
+
+=== R05 FIXED GROUPED REFIT SUMMARY ===
+                         scheme               target_definition  r2_mean  mae_mean
+              chemistry_grouped doi_balanced_log_geometric_mean 0.637335  0.289681
+              chemistry_grouped               frozen_log_median 0.636378  0.292083
+              chemistry_grouped              log_geometric_mean 0.639117  0.288785
+chemistry_publication_connected doi_balanced_log_geometric_mean 0.445924  0.331368
+chemistry_publication_connected               frozen_log_median 0.443486  0.334299
+chemistry_publication_connected              log_geometric_mean 0.446340  0.330739
+            publication_grouped doi_balanced_log_geometric_mean 0.591844  0.299715
+            publication_grouped               frozen_log_median 0.590758  0.302053
+            publication_grouped              log_geometric_mean 0.594470  0.298348
+
+=== R05 STATUS ===
+{
+  "audit_status": "PASS",
+  "repeated_composition_count": 9,
+  "median_duplicate_fold_spread": 1.9705882352941178,
+  "max_duplicate_fold_spread": 5.727699530516432,
+  "raw_geometric_mean_changed_targets": 4,
+  "max_abs_alternative_target_shift_log10": 0.12206089848525137
+}

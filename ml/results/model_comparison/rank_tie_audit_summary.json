@@ -1,0 +1,45 @@
+{
+  "et": {
+    "max_prediction_reconstruction_error": 8.881784197001252e-16,
+    "n_candidates_with_changed_median_rank": 20419,
+    "largest_absolute_median_rank_change": 57.5,
+    "min_distinct_scores_per_seed": 21587,
+    "max_distinct_scores_per_seed": 23824
+  },
+  "xgb": {
+    "max_prediction_reconstruction_error": 2.3120117198516255e-07,
+    "n_candidates_with_changed_median_rank": 36352,
+    "largest_absolute_median_rank_change": 1668.0,
+    "min_distinct_scores_per_seed": 1885,
+    "max_distinct_scores_per_seed": 2369
+  },
+  "preferred": {
+    "max_prediction_reconstruction_error": 8.881784197001252e-16,
+    "n_candidates_with_changed_median_rank": 19983,
+    "largest_absolute_median_rank_change": 50.75,
+    "min_distinct_scores_per_seed": 21951,
+    "max_distinct_scores_per_seed": 24067
+  },
+  "primary_ensemble_top10": {
+    "membership_unchanged": true,
+    "removed_ids": [],
+    "added_ids": []
+  },
+  "primary_ensemble_top50": {
+    "membership_unchanged": true,
+    "removed_ids": [],
+    "added_ids": []
+  },
+  "primary_ensemble_top100": {
+    "membership_unchanged": true,
+    "removed_ids": [],
+    "added_ids": []
+  },
+  "investigated_candidates": {
+    "number": 10,
+    "primary_median_ranks_unchanged": true,
+    "original_top50_members": 9,
+    "tie_aware_top50_members": 9
+  },
+  "scope": "Fixed-model refit and exact-score tie sensitivity; historical screening and atomistic selections remain unchanged. Average ranks share a position for exact ties."
+}

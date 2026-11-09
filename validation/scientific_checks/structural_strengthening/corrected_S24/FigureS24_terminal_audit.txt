@@ -1,0 +1,58 @@
+==========================================================================================
+AUTHORITATIVE FIGURE S24
+==========================================================================================
+
+F1
+  SOURCE_CIF=validation/scientific_checks/structural_strengthening/authoritative_qe_cifs/F1_QE_final_authoritative.cif
+  SOURCE_CIF_SHA256=3238414fe62c8acfc0b4ec9e364d8d3536a4c9fe0acd28f93b9675792bf9c022
+  POLYHEDRON_COUNT=100
+  MIN_CENTER_O_A=1.541424
+  MAX_CENTER_O_A=2.331072
+
+F2
+  SOURCE_CIF=validation/scientific_checks/structural_strengthening/authoritative_qe_cifs/F2_QE_final_authoritative.cif
+  SOURCE_CIF_SHA256=59b7d0f53184f606748bb3bf3e0cf9360655531ac16177eea52ddc530b04e7d1
+  POLYHEDRON_COUNT=100
+  MIN_CENTER_O_A=1.540016
+  MAX_CENTER_O_A=2.315066
+
+F3
+  SOURCE_CIF=validation/scientific_checks/structural_strengthening/authoritative_qe_cifs/F3_QE_final_authoritative.cif
+  SOURCE_CIF_SHA256=4f2dc45e3fa8fe018c2660453372faa8bdee089bcdc456d41cd8b9b5a6041556
+  POLYHEDRON_COUNT=100
+  MIN_CENTER_O_A=1.525490
+  MAX_CENTER_O_A=2.352750
+
+F5
+  SOURCE_CIF=validation/scientific_checks/structural_strengthening/authoritative_qe_cifs/F5_QE_final_authoritative.cif
+  SOURCE_CIF_SHA256=51201cb6df9bf13e7364bb9d5e6084b77d211e2a08cacb73c25d585779166f3c
+  POLYHEDRON_COUNT=100
+  MIN_CENTER_O_A=1.525163
+  MAX_CENTER_O_A=2.936944
+
+VALIDATION_GATES
+exact_finalists = PASS
+all_compositions_match = PASS
+all_polyhedra_non_degenerate = PASS
+all_shell_distances_positive = PASS
+F4_absent = PASS
+100_polyhedra_per_finalist = PASS
+
+OUTPUTS
+FigureS24_polyhedron_audit.csv edb35c800fdddaed30d7e1f14b160eb5f7d1bf2d63d2d1f80713c9c06580ff03
+FigureS24_authoritative_polyhedral_structures.pdf 1e9884eaad274306e706b28d531a76d65633ae15cb62458fc770a26ed088a4e7
+FigureS24_authoritative_polyhedral_structures.png e43ad4716fe4e53116f956fe75eb38c7ff7f7e7e29a3e951be11fba03a4b4a9d
+FigureS24_caption.txt 941f66879ca91437bdb9842587d82cbea70c3738cafe1405fbb84f3f15fa4ac5
+FigureS24_generation_report.txt 99abf6288aac6c4302488ef45a9a389d5c66df1d4be259bef7a02d522937b112
+FigureS24_F1_authoritative.png 30c84d8c3233d98978ae6572dfd6004f319e6ddc6d3c38c3abd832627a13c242
+FigureS24_F2_authoritative.png 97ac160ad2a2e5ed2791b9b34f811dc29905fa4b562a6bad4fcb4dc8d52daae9
+FigureS24_F3_authoritative.png 8eaa6378a1203c791264c252b4b2cc53eed092532d10f0c6bbdf45231d00a9ed
+FigureS24_F5_authoritative.png 66b1daf871be1f9c8096a3b04f93c9fc5004f49b0f6e7a669d6bc0c39d07fec9
+
+ROOT_SEAL_SHA256=8c80fe31350bf62a5cb636f7be4c95114c0ab790b7f67c5dcaafc07b62a3e3f5
+V2_FILES=1343
+SCIENTIFIC_SIMULATION_RUN=NO
+CPU_POSTPROCESSING_ONLY=YES
+SEALED_V2_MODIFIED=NO
+FIGURES24_REGENERATION=PASS
+==========================================================================================

@@ -1,0 +1,23 @@
+{
+  "data_measurements": 122,
+  "data_targets": 107,
+  "features": 10,
+  "candidate_universe": 38325,
+  "discovery_eligible_unseen": 38291,
+  "already_measured_grid_compositions": 34,
+  "top100_pool_size": 100,
+  "top50_pool_size": 50,
+  "selected_candidate_count": 10,
+  "et_selected_top50": 10,
+  "primary_model": "et_xgb_blend_50_50",
+  "primary_selected_top50": 9,
+  "primary_selected_top100": 10,
+  "blend_selected_top50": 9,
+  "selected_current_et_top10": 5,
+  "selected_inside_ad122": 10,
+  "dft_attempted": 5,
+  "dft_converged": 4,
+  "dft_not_converged": 1,
+  "excluded_chgnet_rerun": true,
+  "selection_interpretation": "Primary ensemble top100 includes all ten studied chemistries; the first 50 includes nine. The independent ExtraTrees top50 includes all ten. Compositionally matched and nonmatched chemistry examples do not imply a prospectively recorded ten-member optimizer."
+}

@@ -1,0 +1,6 @@
+finalist,observed_800K_mean_D_cm2_s,observed_800K_sample_CV,seed_resampling_800K_mean_D_q025,seed_resampling_800K_mean_D_median,seed_resampling_800K_mean_D_q975,resampling_fraction_rank1_800K,resampling_fraction_top2_800K,mean_resampled_rank_800K,interpretation
+F1,1.3595428958826523e-05,0.23789057553086068,1.120352245371327e-05,1.3595428958826524e-05,1.7275188775804304e-05,0.25372,0.541,2.60576,"Descriptive seed sensitivity, not probability of a true conductivity ranking"
+F2,1.2021707623507879e-05,0.41214256446347936,7.592862248656672e-06,1.2021707623507879e-05,1.7372629398549052e-05,0.13224,0.26184,3.7348,"Descriptive seed sensitivity, not probability of a true conductivity ranking"
+F3,1.4260373224074803e-05,0.23658015144774994,1.222994083025019e-05,1.4260373224074803e-05,1.8154826010931115e-05,0.47956,0.68648,2.06428,"Descriptive seed sensitivity, not probability of a true conductivity ranking"
+F4,1.279106583688333e-05,0.037394109775289265,1.2239332966582828e-05,1.279106583688333e-05,1.3088705729739236e-05,0.03216,0.21716,3.22202,"Descriptive seed sensitivity, not probability of a true conductivity ranking"
+F5,1.2531102445955786e-05,0.2535752746735899,8.904479727736188e-06,1.2531102445955786e-05,1.482680997872193e-05,0.10232,0.29352,3.37314,"Descriptive seed sensitivity, not probability of a true conductivity ranking"

@@ -1,0 +1,11 @@
+feature,mean_abs_shap
+mobile_na,0.011169044004765422
+m_site_radius_mean,0.06440630776533308
+m_site_radius_std,0.04586603102041466
+m_site_entropy,0.04996222883512909
+m_site_en_var,0.03030924319855107
+m_site_ox_mean,0.07718476244488738
+m_site_aliovalent_fraction,0.01790563003667871
+m_site_species_count,0.004413613753938497
+si_fraction,0.10624950910240506
+bond_ionicity_mean,0.1457584391739585

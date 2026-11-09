@@ -1,0 +1,58 @@
+========================================================================================
+FIGURE S21 + TABLE S4 RECONCILIATION
+========================================================================================
+
+F1
+  DV_PCT=-0.574366
+  RMS_STRAIN_PCT=0.285576
+  ALL_ATOM_RMS_A=0.024745710
+  NA_RMS_A=0.018551272
+  FRAMEWORK_RMS_A=0.025822066
+  ATOM_MAPPING=PASS
+
+F2
+  DV_PCT=-0.666978
+  RMS_STRAIN_PCT=0.385518
+  ALL_ATOM_RMS_A=0.035027581
+  NA_RMS_A=0.050709038
+  FRAMEWORK_RMS_A=0.030888218
+  ATOM_MAPPING=PASS
+
+F3
+  DV_PCT=-0.700581
+  RMS_STRAIN_PCT=0.374472
+  ALL_ATOM_RMS_A=0.026899616
+  NA_RMS_A=0.022220159
+  FRAMEWORK_RMS_A=0.027716566
+  ATOM_MAPPING=PASS
+
+F5
+  DV_PCT=+0.675940
+  RMS_STRAIN_PCT=0.487098
+  ALL_ATOM_RMS_A=0.025302584
+  NA_RMS_A=0.022522816
+  FRAMEWORK_RMS_A=0.025822654
+  ATOM_MAPPING=PASS
+
+VALIDATION_GATES
+exact_finalists = PASS
+all_identity_mappings_pass = PASS
+all_abs_dV_below_1pct = PASS
+all_all_atom_RMS_below_0p1A = PASS
+all_framework_RMS_below_0p1A = PASS
+
+OUTPUTS
+TableS4_cross_fidelity_structural_validation.csv 9c7a89015f6af838ea6f4d70e1f52ba380ec4a1836a6d2055c8f73398b29ff3b
+TableS4_cross_fidelity_structural_validation.tsv c94583d2a664ff513f9b860d5d5d17aa7d1597f8f66a61771e6c5115173f4a59
+FigureS21_cross_fidelity_structural_validation.pdf 08e44951f1adaae293b48f066fbc5ad534fb3c1cc55b14b35abb6cb4e91f565e
+FigureS21_cross_fidelity_structural_validation.png cee3af532ef958c3e533d6aecc3cf37ae8df743ba36410efb05414bf8fc11465
+FigureS21_caption.txt f2c5b0e63f4a7a5796c4a8ebcde58ab7d8838fe269b69b94ee55fba111ef7678
+TableS4_caption.txt 68417d98a8b7646b8f9bf33cbc0fff4e214cb533c606f400cbaf53cc18649cb2
+
+ROOT_SEAL_SHA256=8c80fe31350bf62a5cb636f7be4c95114c0ab790b7f67c5dcaafc07b62a3e3f5
+V2_FILES=1343
+SCIENTIFIC_SIMULATION_RUN=NO
+CPU_POSTPROCESSING_ONLY=YES
+SEALED_V2_MODIFIED=NO
+S21_TABLES4_RECONCILIATION=PASS
+========================================================================================

@@ -1,0 +1,13 @@
+{
+  "observed_grouped_r2": 0.5297510877827969,
+  "n_permutations": 100,
+  "trees_per_component_per_fold": 30,
+  "null_r2_mean": -0.08528718085208382,
+  "null_r2_sd": 0.060089890098415547,
+  "null_r2_max": 0.0909216584069592,
+  "empirical_p": 0.009900990099009901,
+  "data_measurements": 122,
+  "data_targets": 107,
+  "method": "Five chemistry-grouped shuffled GroupKFold folds, SEED=314159; 30 ET trees + 30 XGBoost estimators with the original fixed hyperparameters; one full OOF R2 per random permutation of the 107 target labels, keeping the composition features and chemistry-fold assignments fixed. Permutation seed=SEED+505.",
+  "scope_note": "Reduced-tree, newly reconstructed reproducible null diagnostic; not a substitute for the full nested grouped model evaluation."
+}

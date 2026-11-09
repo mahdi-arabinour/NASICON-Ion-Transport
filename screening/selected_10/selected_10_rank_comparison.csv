@@ -1,0 +1,11 @@
+shortlist_priority,candidate_id,composition,ensemble_discovery_position,ensemble_full_grid_median_rank,in_ensemble_top50,in_ensemble_top100,et_discovery_position,et_full_grid_median_rank,in_et_top50,ad_status,dft_finalist,dft_status,dft_attempted
+1,NASICON_C_93B191BDB2A419C1,Na3.45Ga0.05Zr1.95Si2.4P0.6O12,15,17.0,True,True,3,2.5,True,inside,F2,CONVERGED,True
+2,NASICON_C_610ACBF0099065DB,Na3.45In0.05Zr1.95Si2.4P0.6O12,1,1.0,True,True,2,2.5,True,inside,F1,CONVERGED,True
+3,NASICON_C_C7DFF1D7F26CAF3D,Na3.4Ca0.1Zr1.9Si2.2P0.8O12,24,26.0,True,True,4,6.0,True,inside,F4,NOT_CONVERGED,True
+4,NASICON_C_6AB9B2633213D5F3,Na3.4Hf1.9Zn0.1Si2.2P0.8O12,36,38.0,True,True,6,8.5,True,inside,F5,CONVERGED,True
+5,NASICON_C_FCCF06002B87AD68,Na3.4Y0.2Zr1.8Si2.2P0.8O12,32,34.5,True,True,5,7.0,True,inside,,NOT_ATTEMPTED,False
+6,NASICON_C_0D327B5C3BFCCC7A,Na3.3Ca0.05Zr1.95Si2.2P0.8O12,3,3.5,True,True,30,34.0,True,inside,F3,CONVERGED,True
+7,NASICON_C_2A0D2D9BC989869A,Na3.4Sr0.1Zr1.9Si2.2P0.8O12,46,48.0,True,True,36,38.5,True,inside,,NOT_ATTEMPTED,False
+8,NASICON_C_B22AA05DAC592DBA,Na3.3Ca0.05Hf1.95Si2.2P0.8O12,21,23.0,True,True,15,16.0,True,inside,,NOT_ATTEMPTED,False
+9,NASICON_C_48341557CE953483,Na3.4Ca0.1Hf1.9Si2.2P0.8O12,72,74.5,False,True,16,16.5,True,inside,,NOT_ATTEMPTED,False
+10,NASICON_C_242C194F1CBEDA7A,Na3.5Zn0.15Zr1.85Si2.2P0.8O12,9,11.0,True,True,37,40.0,True,inside,,NOT_ATTEMPTED,False

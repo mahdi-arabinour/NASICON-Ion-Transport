@@ -1,0 +1,14 @@
+field,role,definition,unit
+composition_key,identifier/provenance,Canonical sorted element:amount key used for duplicate detection and joins.,dimensionless / categorical
+composition,identifier/provenance,Composition.,dimensionless / categorical
+sigma,target/measurement summary,Official composition-level conductivity target in S/cm; geometric median for duplicate measurements.,S/cm
+log10_sigma,target/measurement summary,Base-10 logarithm of sigma in S/cm.,log10(S/cm)
+n_measurements,target/measurement summary,Number of measurement records aggregated into the composition-level target.,dimensionless / categorical
+sigma_min,target/measurement summary,Sigma min.,S/cm
+sigma_max,target/measurement summary,Sigma max.,S/cm
+duplicate_log10_range,target/measurement summary,Range of contributing log10 conductivity values for duplicate compositions.,log10(S/cm)
+temperature_C_min,target/measurement summary,Temperature c min.,degC
+temperature_C_max,target/measurement summary,Temperature c max.,degC
+primary_source_dois,identifier/provenance,Pipe-separated primary-source DOIs available for contributing measurements.,dimensionless / categorical
+conductivity_components,identifier/provenance,"Reported conductivity component(s), e.g., total, bulk, ionic, or not reported.",dimensionless / categorical
+chemistry_group,identifier/provenance,Chemistry group.,dimensionless / categorical

@@ -1,0 +1,82 @@
+{
+  "status": "ANALYSIS_COMPLETE",
+  "candidate_id": "NASICON_C_93B191BDB2A419C1",
+  "formula": "Na3.45Ga0.05Zr1.95Si2.4P0.6O12",
+  "ordering_id": "ORD04",
+  "trajectory_frames": 1251,
+  "expected_frames": 1251,
+  "frame_dt_ps": 0.02,
+  "total_time_ps": 25.0,
+  "equilibration_ps": 5.0,
+  "production_ps": 20.0,
+  "Na_atom_count": 69,
+  "framework_atom_count": 340,
+  "temperature_target_K": 800.0,
+  "temperature_production_mean_K": 800.3154200522404,
+  "temperature_production_std_K": 23.258026425289252,
+  "temperature_production_min_K": 734.4752303240764,
+  "temperature_production_max_K": 862.9917958110051,
+  "max_cell_component_change_A": 0.0,
+  "maximum_framework_drift_A": 0.11022385720688516,
+  "Na_single_origin_MSD_final_A2": 18.830482477403653,
+  "framework_single_origin_MSD_final_A2": 0.1939154195634572,
+  "oxygen_single_origin_MSD_final_A2": 0.24116069568598178,
+  "Na_time_averaged_MSD_max_lag_A2": 15.81215926726977,
+  "Na_net_displacement_mean_A": 3.4043720970679723,
+  "Na_net_displacement_median_A": 3.3327873462444386,
+  "Na_net_displacement_max_A": 12.716321030255088,
+  "Na_fraction_net_displacement_gt_2A": 0.6231884057971014,
+  "minimum_sampled_pair_distance_A": 1.4112567598103576,
+  "minimum_pair_distance_time_ps": 11.6,
+  "main_diffusion_fit_window_ps": [
+    4.0,
+    14.0
+  ],
+  "main_diffusion_fit": {
+    "slope_A2_ps": 1.042357763912943,
+    "intercept_A2": 0.7548333895426717,
+    "r2": 0.9963318686764303,
+    "D_A2_ps": 0.17372629398549053,
+    "D_cm2_s": 1.7372629398549052e-05
+  },
+  "window_sensitivity": {
+    "2-6_ps": {
+      "slope_A2_ps": 1.0467902694064453,
+      "intercept_A2": 0.5990451134969264,
+      "r2": 0.9992832530942557,
+      "D_A2_ps": 0.1744650449010742,
+      "D_cm2_s": 1.744650449010742e-05
+    },
+    "4-8_ps": {
+      "slope_A2_ps": 1.1036897851574485,
+      "intercept_A2": 0.32243797208231006,
+      "r2": 0.9998442269612438,
+      "D_A2_ps": 0.18394829752624142,
+      "D_cm2_s": 1.8394829752624144e-05
+    },
+    "6-10_ps": {
+      "slope_A2_ps": 1.123192017538645,
+      "intercept_A2": 0.18775745628738494,
+      "r2": 0.9996528155449411,
+      "D_A2_ps": 0.18719866958977416,
+      "D_cm2_s": 1.871986695897742e-05
+    },
+    "8-12_ps": {
+      "slope_A2_ps": 1.0638995003511862,
+      "intercept_A2": 0.7094562334038731,
+      "r2": 0.9985265469608249,
+      "D_A2_ps": 0.17731658339186437,
+      "D_cm2_s": 1.773165833918644e-05
+    },
+    "10-14_ps": {
+      "slope_A2_ps": 0.8512216456981927,
+      "intercept_A2": 3.039056233483202,
+      "r2": 0.9912716399528559,
+      "D_A2_ps": 0.14187027428303212,
+      "D_cm2_s": 1.4187027428303213e-05
+    }
+  },
+  "positive_window_D_CV": 0.09363121467321783,
+  "sampling_assessment": "PRELIMINARY_DIFFUSION_SIGNAL_USABLE",
+  "important_interpretation": "Diffusivity is a preliminary CHGNet-MD tracer estimate at 800 K. Do not interpret as experimental room-temperature ionic conductivity."
+}

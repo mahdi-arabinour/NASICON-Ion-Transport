@@ -1,0 +1,177 @@
+{
+  "J09": {
+    "snapshots": 12,
+    "independent_seed_trajectories": 4,
+    "timepoints_ps": [
+      10,
+      15,
+      20
+    ],
+    "max_atom_vector_error_eV_per_A": 1.2284196369439935,
+    "max_error_case": [
+      "F3",
+      "20260811",
+      1000,
+      "O",
+      246
+    ],
+    "species": [
+      {
+        "candidate": "F2",
+        "element": "Ga",
+        "atomic_rows_across_6_frames": 6,
+        "component_mae_eV_per_A": "0.133505327",
+        "p95_atom_vector_error_eV_per_A": "0.460637568",
+        "max_atom_vector_error_eV_per_A": "0.460637568"
+      },
+      {
+        "candidate": "F2",
+        "element": "Na",
+        "atomic_rows_across_6_frames": 414,
+        "component_mae_eV_per_A": "0.056770569",
+        "p95_atom_vector_error_eV_per_A": "0.210542925",
+        "max_atom_vector_error_eV_per_A": "0.493240653"
+      },
+      {
+        "candidate": "F2",
+        "element": "O",
+        "atomic_rows_across_6_frames": 1440,
+        "component_mae_eV_per_A": "0.191252309",
+        "p95_atom_vector_error_eV_per_A": "0.643505601",
+        "max_atom_vector_error_eV_per_A": "0.999579811"
+      },
+      {
+        "candidate": "F2",
+        "element": "P",
+        "atomic_rows_across_6_frames": 72,
+        "component_mae_eV_per_A": "0.120461190",
+        "p95_atom_vector_error_eV_per_A": "0.513371001",
+        "max_atom_vector_error_eV_per_A": "0.615667991"
+      },
+      {
+        "candidate": "F2",
+        "element": "Si",
+        "atomic_rows_across_6_frames": 288,
+        "component_mae_eV_per_A": "0.122047330",
+        "p95_atom_vector_error_eV_per_A": "0.474602337",
+        "max_atom_vector_error_eV_per_A": "0.752805692"
+      },
+      {
+        "candidate": "F2",
+        "element": "Zr",
+        "atomic_rows_across_6_frames": 234,
+        "component_mae_eV_per_A": "0.171423190",
+        "p95_atom_vector_error_eV_per_A": "0.616847300",
+        "max_atom_vector_error_eV_per_A": "0.928029009"
+      },
+      {
+        "candidate": "F3",
+        "element": "Ca",
+        "atomic_rows_across_6_frames": 6,
+        "component_mae_eV_per_A": "0.152011156",
+        "p95_atom_vector_error_eV_per_A": "0.602690524",
+        "max_atom_vector_error_eV_per_A": "0.602690524"
+      },
+      {
+        "candidate": "F3",
+        "element": "Na",
+        "atomic_rows_across_6_frames": 396,
+        "component_mae_eV_per_A": "0.059021534",
+        "p95_atom_vector_error_eV_per_A": "0.218742147",
+        "max_atom_vector_error_eV_per_A": "0.288051728"
+      },
+      {
+        "candidate": "F3",
+        "element": "O",
+        "atomic_rows_across_6_frames": 1440,
+        "component_mae_eV_per_A": "0.191241576",
+        "p95_atom_vector_error_eV_per_A": "0.644862544",
+        "max_atom_vector_error_eV_per_A": "1.228419637"
+      },
+      {
+        "candidate": "F3",
+        "element": "P",
+        "atomic_rows_across_6_frames": 96,
+        "component_mae_eV_per_A": "0.130868506",
+        "p95_atom_vector_error_eV_per_A": "0.468745640",
+        "max_atom_vector_error_eV_per_A": "0.668284055"
+      },
+      {
+        "candidate": "F3",
+        "element": "Si",
+        "atomic_rows_across_6_frames": 264,
+        "component_mae_eV_per_A": "0.123688367",
+        "p95_atom_vector_error_eV_per_A": "0.495845868",
+        "max_atom_vector_error_eV_per_A": "0.738516635"
+      },
+      {
+        "candidate": "F3",
+        "element": "Zr",
+        "atomic_rows_across_6_frames": 234,
+        "component_mae_eV_per_A": "0.165897196",
+        "p95_atom_vector_error_eV_per_A": "0.594901059",
+        "max_atom_vector_error_eV_per_A": "0.732760469"
+      }
+    ]
+  },
+  "J10": {
+    "accepted": [
+      {
+        "candidate": "F1",
+        "atoms": 409,
+        "ecutwfc_Ry": 70,
+        "ecutrho_Ry": 560,
+        "kpoint": "Gamma",
+        "BFGS_accepted": true,
+        "job_done": true,
+        "SCF_force_correction_warnings": 1,
+        "last_reported_total_force_Ry_per_bohr": "0.005503",
+        "last_reported_pressure_kbar": "-0.01"
+      },
+      {
+        "candidate": "F2",
+        "atoms": 409,
+        "ecutwfc_Ry": 70,
+        "ecutrho_Ry": 560,
+        "kpoint": "Gamma",
+        "BFGS_accepted": true,
+        "job_done": true,
+        "SCF_force_correction_warnings": 2,
+        "last_reported_total_force_Ry_per_bohr": "0.004186",
+        "last_reported_pressure_kbar": "0.08"
+      },
+      {
+        "candidate": "F3",
+        "atoms": 406,
+        "ecutwfc_Ry": 70,
+        "ecutrho_Ry": 560,
+        "kpoint": "Gamma",
+        "BFGS_accepted": true,
+        "job_done": true,
+        "SCF_force_correction_warnings": 1,
+        "last_reported_total_force_Ry_per_bohr": "0.003416",
+        "last_reported_pressure_kbar": "-0.01"
+      },
+      {
+        "candidate": "F5",
+        "atoms": 408,
+        "ecutwfc_Ry": 70,
+        "ecutrho_Ry": 560,
+        "kpoint": "Gamma",
+        "BFGS_accepted": true,
+        "job_done": true,
+        "SCF_force_correction_warnings": 1,
+        "last_reported_total_force_Ry_per_bohr": "0.004973",
+        "last_reported_pressure_kbar": "-0.03"
+      }
+    ],
+    "F4_accepted": false,
+    "F3_gamma_Ry": -21008.89276002,
+    "F3_2x2x2_Ry": -21008.89309016,
+    "F3_delta_meV_atom": 0.011063506201478886,
+    "F3_2x2x2_electronic_SCf_converged": true,
+    "F3_2x2x2_clean_termination": false,
+    "F3_2x2x2_atoms": 406
+  },
+  "note": "Read-only audits of archived force/QE rows. No new physics simulations. Retained evidence does not establish full MLIP transport fidelity or QE numerical convergence."
+}

@@ -1,0 +1,3 @@
+scheme,held_out_group,n_train,n_test,model,r2,mae,rmse
+chemistry_publication_connected,0,52,55,fixed_ET_XGB,0.5969868935005135,0.2772873154848696,0.3702853564553235
+chemistry_publication_connected,0,52,55,train_mean,-0.1911886173577046,0.5351124674950928,0.6366008582571422

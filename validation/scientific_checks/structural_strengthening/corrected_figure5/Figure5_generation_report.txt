@@ -1,0 +1,21 @@
+AUTHORITATIVE FIGURE 5 REGENERATION
+===================================
+F1 mean In-O = 2.177710062 A
+F1 Baur = 0.016648322
+F1 O6 hull = 13.434149329 A3
+F1 volume = 5611.422463855 A3
+
+F2 mean Ga-O = 2.043065178 A
+F2 Baur = 0.038779887
+F2 O6 hull = 11.171934651 A3
+F2 volume = 5588.417538768 A3
+
+F2 vs F1 mean-distance change = -6.182865%
+F2/F1 Baur ratio = 2.329357
+F2 vs F1 Baur change = +132.935704%
+F2 vs F1 hull change = -16.839285%
+F2 vs F1 cell-volume change = -0.409966%
+
+SCIENTIFIC_SIMULATION_RUN=NO
+CPU_POSTPROCESSING_ONLY=YES
+SEALED_V2_MODIFIED=NO

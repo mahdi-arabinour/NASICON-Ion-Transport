@@ -1,0 +1,11 @@
+{
+  "baseline": "NASICON_122_CURRENT_WORKING_REPO.tar.gz",
+  "baseline_regulars_checked": 1689,
+  "baseline_hardlinks_checked_present": 32,
+  "missing": [],
+  "changed_files": [
+    "NASICON_122_JOURNAL_PRECHECK_20261022/00_READ_CURRENT_RELEASE.md"
+  ],
+  "exclusively_changed_release_pointer": true,
+  "scientific_original_files_unchanged": true
+}

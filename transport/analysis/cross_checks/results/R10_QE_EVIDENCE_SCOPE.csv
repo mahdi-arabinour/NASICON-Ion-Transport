@@ -1,0 +1,6 @@
+finalist,atoms,ecutwfc_Ry,ecutrho_Ry,kpoint,status,SCF_force_correction_warning_count,last_QE_kpoint_count
+F1,409,70,560,Gamma,BFGS accepted,1,1
+F2,409,70,560,Gamma,BFGS accepted,2,1
+F3,406,70,560,Gamma,BFGS accepted,1,1
+F5,408,70,560,Gamma,BFGS accepted,1,1
+F4,408,historical attempted,historical attempted,historical attempted,NO ACCEPTED BFGS,not applicable,not applicable

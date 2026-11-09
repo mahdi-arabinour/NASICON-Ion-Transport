@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "source_manuscript_paragraphs": 197,
+  "current_manuscript_paragraphs": 198,
+  "changed_existing_manuscript_paragraph_indices": [
+    28,
+    128
+  ],
+  "added_manuscript_paragraphs": 1,
+  "source_si_paragraphs": 300,
+  "source_si_existing_paragraphs_changed": [
+    299
+  ],
+  "new_si_sections": [
+    "S15.1",
+    "S15.2"
+  ],
+  "unchanged_prior_si_table_count": 38,
+  "new_si_total_table_count": 39,
+  "prior_embedded_images_byte_identical": true,
+  "new_ms_figures": 9,
+  "new_si_figures": 39,
+  "existing_numerical_tables_byte_text_identical": true
+}

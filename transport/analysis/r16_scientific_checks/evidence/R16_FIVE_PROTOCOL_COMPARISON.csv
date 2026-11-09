@@ -1,0 +1,6 @@
+evaluation,n_train,n_test,n_repeats,fit_scope,scoring_scope,r2,mae,independent_external_test,reused_original_predictions,claim_boundary
+PRIMARY_NESTED_5_REPEAT,,107,5,5-fold grouped nested training per repeat,all 107 OOF per repeat,0.5941517642576098,0.3062081218841986,False,False,"Primary nested, not prospective validation"
+FIXED_OOF_ALL_107,,107,10,original fixed-parameter grouped CV folds,107 of 107,0.6063647502381062,0.30556692816456343,False,True,Post-selection fixed-model prediction audit
+FIXED_OOF_SCORE_ONLY_OTHER_52,,52,10,unchanged grouped folds across 107,"52 of original 107, excludes 55 from metric only",0.5918053042226993,0.33577296230096226,False,True,Giant 55 may still be in training; not 52-only refit
+SEPARATE_POSTHOC_REFIT_52_TRAIN_55_TEST,52.0,55,1,train only other 52 with previously selected ET/XGB settings,55 held-out giant component,0.5969868935005136,0.2772873154848697,False,False,Frozen saved refit predictions; model family selected using this dataset
+SEPARATE_FIXED_LOCO_19_COMPONENTS,,107,1,"19 distinct fits, 18 components for each test component","all 107, each held out once",0.6229084188386544,0.3035988338163131,False,False,Post-selection LOCO; not equivalent to nested CV or 52/55 refit

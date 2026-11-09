@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this research dataset, cite the associated manuscript when its publication details are available."
+title: "Source-aware NASICON conductivity screening: In/Ga coordination and finite-time Na dynamics"
+type: dataset
+authors:
+  - given-names: Mahdi
+    family-names: Arabinour
+  - given-names: Nargis
+    family-names: Sultani
+  - given-names: Adam Kamal
+    family-names: Hussain
+  - given-names: Xiangyang
+    family-names: Zhou
+# Authorship order and release metadata are subject to all-author approval.

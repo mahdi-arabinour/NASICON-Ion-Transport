@@ -1,0 +1,37 @@
+F3 K-POINT VALIDATION FINAL RECORD
+
+Generated UTC: 2026-08-19T18:29:17Z
+System: F3
+Atoms: 406
+Calculation: fixed-geometry SCF Gamma vs 2x2x2 k-point mesh
+
+Gamma energy (Ry): -21008.89276002
+2x2x2 energy (Ry): -21008.89309016
+Delta E, 2x2x2 - Gamma (Ry): -0.00033014
+Delta E, 2x2x2 - Gamma (eV): -0.00449178
+Absolute Delta E (meV/atom): 0.01106351
+
+Gamma electronic convergence: PASS
+Gamma clean QE termination: PASS
+
+2x2x2 electronic convergence: PASS
+2x2x2 clean QE termination: FAIL
+2x2x2 termination reason: post-convergence WFC collection failed because filesystem ran out of space
+
+K-point sensitivity threshold: < 1 meV/atom
+K-point sensitivity result: PASS
+
+Scientific conclusion:
+F3 fixed-geometry Gamma vs 2x2x2 k-point sensitivity is negligible
+(~0.0111 meV/atom). The 2x2x2 electronic SCF converged, but the
+job subsequently failed during WFC output collection because of
+insufficient disk space.
+
+Important provenance note:
+The later clean-stop JOB DONE record is not evidence of electronic
+convergence and is not used for this result.
+
+Restored recovery asset:
+90 distributed WFC files were restored separately from active August
+S3 slot_A and verified against the preserved inventory by filename
+and byte size. They are not required to support the energy comparison.

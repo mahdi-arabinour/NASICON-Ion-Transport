@@ -1,0 +1,6 @@
+model,cv_r2,test_r2,test_mae,test_rmse,best_params
+random_forest,0.447822782183536,0.7906536867975156,0.23629897628975877,0.3202372353459872,"{'max_features': 0.8, 'min_samples_leaf': 4, 'n_estimators': 150}"
+xgboost,0.4695324084410661,0.7807954772047766,0.24361911201302056,0.32769055552312515,"{'colsample_bytree': 0.7, 'learning_rate': 0.07, 'max_depth': 1, 'min_child_weight': 4, 'n_estimators': 450, 'reg_alpha': 0.2, 'reg_lambda': 15.0, 'subsample': 1.0}"
+extra_trees,0.4914161782629639,0.7785809156512323,0.2537351640107283,0.3293416784885245,"{'max_depth': 8, 'max_features': 0.8, 'min_samples_leaf': 4, 'n_estimators': 150}"
+svr,0.45298785810882664,0.5222081290411009,0.3377679276156794,0.4837918495985083,"{'model__C': 10, 'model__epsilon': 0.1, 'model__gamma': 0.005}"
+knn,0.3685602111712283,0.365991913657996,0.3594719559946709,0.5572968237394302,"{'model__n_neighbors': 7, 'model__weights': 'uniform'}"

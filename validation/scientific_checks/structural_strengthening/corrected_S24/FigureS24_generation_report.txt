@@ -1,0 +1,38 @@
+AUTHORITATIVE FIGURE S24
+========================
+
+Visualization only; no scientific simulation executed.
+Si/P rendering: four nearest O.
+Zr/Hf/modifier rendering: six nearest O.
+
+F1
+  CIF=validation/scientific_checks/structural_strengthening/authoritative_qe_cifs/F1_QE_final_authoritative.cif
+  CIF_SHA256=3238414fe62c8acfc0b4ec9e364d8d3536a4c9fe0acd28f93b9675792bf9c022
+  POLYHEDRA=100
+  MIN_CENTER_O_A=1.541424
+  MAX_CENTER_O_A=2.331072
+
+F2
+  CIF=validation/scientific_checks/structural_strengthening/authoritative_qe_cifs/F2_QE_final_authoritative.cif
+  CIF_SHA256=59b7d0f53184f606748bb3bf3e0cf9360655531ac16177eea52ddc530b04e7d1
+  POLYHEDRA=100
+  MIN_CENTER_O_A=1.540016
+  MAX_CENTER_O_A=2.315066
+
+F3
+  CIF=validation/scientific_checks/structural_strengthening/authoritative_qe_cifs/F3_QE_final_authoritative.cif
+  CIF_SHA256=4f2dc45e3fa8fe018c2660453372faa8bdee089bcdc456d41cd8b9b5a6041556
+  POLYHEDRA=100
+  MIN_CENTER_O_A=1.525490
+  MAX_CENTER_O_A=2.352750
+
+F5
+  CIF=validation/scientific_checks/structural_strengthening/authoritative_qe_cifs/F5_QE_final_authoritative.cif
+  CIF_SHA256=51201cb6df9bf13e7364bb9d5e6084b77d211e2a08cacb73c25d585779166f3c
+  POLYHEDRA=100
+  MIN_CENTER_O_A=1.525163
+  MAX_CENTER_O_A=2.936944
+
+SCIENTIFIC_SIMULATION_RUN=NO
+CPU_POSTPROCESSING_ONLY=YES
+SEALED_V2_MODIFIED=NO

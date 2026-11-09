@@ -1,0 +1,43 @@
+AUTHORITATIVE FIGURE S23 V2
+===========================
+Na cage definition: convex hull of EIGHT nearest O vectors.
+
+F1 (In)
+  volume/O12 = 280.571123 A3
+  modifier mean6 O = 2.177710 A
+  modifier Baur = 0.016648
+  modifier O6 hull = 13.434149 A3
+  Na O8 cage hull = 29.409844 +/- 2.518231 A3
+  nearest Na-Na = 3.558704 +/- 0.213745 A
+  minimum Na-Na = 3.211013 A
+
+F2 (Ga)
+  volume/O12 = 279.420877 A3
+  modifier mean6 O = 2.043065 A
+  modifier Baur = 0.038780
+  modifier O6 hull = 11.171935 A3
+  Na O8 cage hull = 29.285360 +/- 2.571234 A3
+  nearest Na-Na = 3.536864 +/- 0.211623 A
+  minimum Na-Na = 3.197691 A
+
+F3 (Ca)
+  volume/O12 = 280.425157 A3
+  modifier mean6 O = 2.319342 A
+  modifier Baur = 0.009335
+  modifier O6 hull = 16.003866 A3
+  Na O8 cage hull = 28.931870 +/- 2.850966 A3
+  nearest Na-Na = 3.512278 +/- 0.228809 A
+  minimum Na-Na = 3.173286 A
+
+F5 (Zn)
+  volume/O12 = 277.163248 A3
+  modifier mean6 O = 2.234665 A
+  modifier Baur = 0.108096
+  modifier O6 hull = 13.912991 A3
+  Na O8 cage hull = 29.098624 +/- 3.054795 A3
+  nearest Na-Na = 3.534999 +/- 0.224189 A
+  minimum Na-Na = 3.148044 A
+
+SCIENTIFIC_SIMULATION_RUN=NO
+CPU_POSTPROCESSING_ONLY=YES
+SEALED_V2_MODIFIED=NO

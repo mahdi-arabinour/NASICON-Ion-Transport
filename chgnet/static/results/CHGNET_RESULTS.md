@@ -1,0 +1,9 @@
+# CHGNet structural-screening results
+
+All 100 planned structures produced atomic result records. Of these, 92 were CONVERGED_QC_PASS, 7 were CONVERGED_QC_REVIEW, and 1 reached the maximum-step limit. 6 candidates retained 10/10 clean converged orderings, while every candidate retained at least 5/10 clean converged orderings. Therefore, every composition had at least one clean relaxed structure available for downstream first-principles calculations.
+
+The converged QC-review cases were localized framework-coordination flags rather than tetrahedral-framework failures: 0 flagged structures contained a non-fourfold Si/P tetrahedral site. One ordering (C6 ORD04) reached the 1000-step limit with final fmax=0.405 eV/A; its geometry passed the automated QC, but its energy was excluded from ordering-energy interpretation because the force criterion was not met.
+
+Across candidates, the clean within-composition ordering-energy spread ranged from 2.04 to 5.87 meV/atom (median 3.05 meV/atom). These narrow per-atom ranges are interpreted only as configurational sensitivity within a fixed composition, not as evidence of cross-composition thermodynamic stability. The candidate with the lowest clean-ordering fraction was C10 (Na3.5Zn0.15Zr1.85Si2.2P0.8O12), with 5/10 clean orderings; this composition is therefore described as showing greater ordering-dependent structural sensitivity under the predefined QC rules.
+
+For downstream DFT, only CONVERGED_QC_PASS structures are eligible as preferred starting configurations when a clean alternative exists. The best clean ordering for each composition is reported in chgnet/static/results/candidate_ordering_summary.csv. Candidate selection for DFT must combine the frozen ML ensemble, uncertainty/applicability support, novelty, CHGNet structural robustness, and mechanistic diversity; it must not use raw CHGNet energy to rank different compositions.

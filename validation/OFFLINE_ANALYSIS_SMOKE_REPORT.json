@@ -1,0 +1,14 @@
+{
+  "environment": "isolated copy of NASICON_122 generated for tests; original scientific files and models untouched",
+  "checks": {
+    "connected_group_R02": "PASS: archived 107-target, ten-repeat audit; no model refitting",
+    "R16": "PASS: crosswalk and exposure metrics; no model refitting",
+    "R19": "PASS: five-repeat nested R2 means, SD and 75 folds, no model refitting",
+    "retained_evidence": "PASS: R07, R10, R15 frozen evidence checks",
+    "descriptive_plot_rebuild": "PASS: two archived descriptive graphs rendered; not atomistic simulation"
+  },
+  "LOCO_refit_not_executed": "True: original graph_and_loco.py intentionally not run because it refits models",
+  "raw_ASE_trajectory_source_archives_not_executed_or_redownloaded": true,
+  "source": "Author-retained archive in ChatGPT Library; full latest synchronized SR2-SR5 archive not available in this session",
+  "journal_submission_ready": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "candidate_id": "NASICON_C_93B191BDB2A419C1",
+  "formula": "Na3.45Ga0.05Zr1.95Si2.4P0.6O12",
+  "structure_id": "NASICON_C_93B191BDB2A419C1_ORD04",
+  "ordering_id": "ORD04",
+  "temperature_K": 1000,
+  "trajectory_frames": 1251,
+  "total_steps": 12500,
+  "total_ps": 25.0,
+  "wall_s": 2503.7806124687195,
+  "finished_utc": "2026-08-10T17:19:54.137941+00:00"
+}

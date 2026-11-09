@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "candidate_id": "NASICON_C_6AB9B2633213D5F3",
+  "formula": "Na3.4Hf1.9Zn0.1Si2.2P0.8O12",
+  "structure_id": "NASICON_C_6AB9B2633213D5F3_ORD09",
+  "ordering_id": "ORD09",
+  "temperature_K": 800,
+  "trajectory_frames": 1251,
+  "total_steps": 12500,
+  "total_ps": 25.0,
+  "wall_s": 2657.666401863098,
+  "finished_utc": "2026-08-10T08:06:55.600049+00:00"
+}
